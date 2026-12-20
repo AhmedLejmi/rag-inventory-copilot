@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T18:56:59+00:00",
-  "mode": "extractive",
+  "generated_at": "2026-12-20T22:02:59+00:00",
+  "mode": "groq",
   "top_k": 4,
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "vectorstore": {
@@ -21,7 +21,7 @@
       "test_id": "T1",
       "kind": "explicite",
       "question": "What is the definition of a Reorder Point (ROP)?",
-      "answer": "The implementation of the Reorder Point (ROP) technique is proposed using a mathematical formula (1) considering daily demand, delivery time, and safety stock. [abc_eoq_rop_tire_retailer_2024.pdf, p. 3] d. L + SS = ROP where: d: Daily demand; L: Lead time; SS: Security stock. [abc_eoq_rop_tire_retailer_2024.pdf, p. 3]",
+      "answer": "The Reorder Point (ROP) is the inventory level that triggers a new purchase order; it is calculated as the product of daily demand and lead‑time plus the safety‑stock quantity (i.e., d × L + SS) [abc_eoq_rop_tire_retailer_2024.pdf, p. 3].",
       "sources": [
         {
           "source": "abc_eoq_rop_tire_retailer_2024.pdf",
@@ -30,8 +30,8 @@
       ],
       "abstained": false,
       "reason": null,
-      "mode": "extractive",
-      "model": null,
+      "mode": "groq",
+      "model": "openai/gpt-oss-120b",
       "retrieved": [
         {
           "rank": 1,
@@ -71,21 +71,21 @@
       "test_id": "T2",
       "kind": "explicite",
       "question": "What is the role of safety stock in inventory management?",
-      "answer": "The objective of end-to-end safety stock placement is to calculate how much and where to keep extra stock across the whole supply chain to mitigate stockout risks due to supply and demand uncertainty. [rl_safety_stock_optimisation_2021.pdf, p. 1] The simplest formulation of the safety stock placement problem is the following: Minimise the total safety stock costs across all echelons in a supply chain, whilst ensuring that stockouts are prevented. [rl_safety_stock_optimisation_2021.pdf, p. 2] Over the years, safety stock placement has evolved to include more variables, capturing the various intricacies of supply chains. [rl_safety_stock_optimisation_2021.pdf, p. 2]",
+      "answer": "Safety stock is the extra inventory kept in the supply chain as a buffer against demand and supply uncertainty. Its purpose is to prevent stock‑outs while meeting service‑level targets, with the amount and location of the buffer chosen to balance the cost of holding the extra stock against the risk of shortages【rl_safety_stock_optimisation_2021.pdf, p. 1】. It is therefore a key lever for ensuring that replenishment policies (order quantity, reorder point, etc.) can meet higher service levels, especially for high‑value or highly variable SKUs【abc_xyz_qr_warehouse_policy_2026.pdf, p. 8】.",
       "sources": [
         {
           "source": "rl_safety_stock_optimisation_2021.pdf",
           "page": 1
         },
         {
-          "source": "rl_safety_stock_optimisation_2021.pdf",
-          "page": 2
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 8
         }
       ],
       "abstained": false,
       "reason": null,
-      "mode": "extractive",
-      "model": null,
+      "mode": "groq",
+      "model": "openai/gpt-oss-120b",
       "retrieved": [
         {
           "rank": 1,
@@ -125,15 +125,15 @@
       "test_id": "T3",
       "kind": "multi-passages",
       "question": "How do demand variability and lead time together influence safety stock and stockout risk?",
-      "answer": "XYZ captures the operational consequence of uncertainty: higher variability increases the probability that demand during lead time will exceed expectations, which pushes the system toward stockouts unless reorder points and buffers are adjusted accordingly. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 13] Hence, safety stock is defined as inventory used to cover the lead time period (S Ij + T j -S j). [rl_safety_stock_optimisation_2021.pdf, p. 2] This variability profile implies that uncertainty is a practical driver of inventory performance and must be explicitly addressed in policy design; in particular, Z-class items are more prone to stockouts if reorder points and buffers do not adequately account for demand fluctuations and lead-time uncertainty. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 6]",
+      "answer": "Demand variability (the standard deviation σ of demand) and the length of the lead‑time window (the sum of supplier service time, processing time and the customer‑guaranteed service time) both drive the amount of safety stock that must be held. In the safety‑stock formula, the variability term σ is multiplied by a service‑level factor z and then applied to the total lead‑time period (SI + T – S) — so higher σ or longer lead times directly increase the safety‑stock quantity needed to cover that interval【rl_safety_stock_optimisation_2021.pdf, p. 2】.  \n\nIf safety stock (or the associated reorder point) is not raised to reflect this higher variability and longer lead time, the probability that demand during lead time exceeds expectations rises, pushing the system toward stockouts. Studies show that higher variability makes stockouts more likely unless buffers are enlarged, and items with both high demand fluctuation and lead‑time uncertainty (e.g., Z‑class SKUs) are especially prone to stockouts when buffers are inadequate【abc_xyz_qr_warehouse_policy_2026.pdf, p. 13】【abc_xyz_qr_warehouse_policy_2026.pdf, p. 6】.  \n\nThus, greater demand variability and longer or more uncertain lead times increase required safety stock, and failing to adjust buffers accordingly elevates stockout risk.",
       "sources": [
-        {
-          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
-          "page": 13
-        },
         {
           "source": "rl_safety_stock_optimisation_2021.pdf",
           "page": 2
+        },
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 13
         },
         {
           "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
@@ -142,8 +142,8 @@
       ],
       "abstained": false,
       "reason": null,
-      "mode": "extractive",
-      "model": null,
+      "mode": "groq",
+      "model": "openai/gpt-oss-120b",
       "retrieved": [
         {
           "rank": 1,
@@ -183,11 +183,11 @@
       "test_id": "T4",
       "kind": "reformulation",
       "question": "How can a warehouse avoid running out of slow-moving items without over-investing in stock?",
-      "answer": "C-related classes support simplified control: lower value exposure allows smaller buffers and smaller order quantities, reducing holding costs without materially increasing financial risk. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 9] Meanwhile, low-value but volatile items (e.g., CZ = 16 SKUs) indicate that even when financial exposure per item is limited, demand uncertainty can still trigger repeated stockouts unless a minimum buffer and appropriate reorder logic are applied. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 7] By aligning buffer levels and reorder triggers with item value and uncertainty, the proposed design concentrates control efforts on the most impactful and risky SKU groups, while maintaining cost efficiency for lower-priority items. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 10]",
+      "answer": "A warehouse can keep slow‑moving SKUs from stock‑outs by treating them as a low‑risk class and applying a **minimal, demand‑driven safety stock and modest reorder quantities** rather than a one‑size‑fits‑all policy.  \n\n* By classifying items (e.g., C‑related or low‑value groups) the policy calls for **smaller buffers and smaller order sizes**, which cuts holding costs while still providing enough inventory to cover occasional demand spikes【Passage 4, p. 8】.  \n* Even for low‑value but volatile SKUs (e.g., the CZ group), a **minimum buffer and appropriate reorder logic** are set to prevent repeated stockouts without tying up excess capital【Passage 3, p. 7】.  \n* The overall approach aligns buffer levels and reorder points with each item’s value and demand uncertainty, concentrating tighter control on high‑value or high‑variability items and using lighter control for slow‑moving, low‑risk items【Passage 1, p. 9】.  \n\nThus, a class‑based inventory policy that assigns modest safety stock and reorder points to slow‑moving, low‑risk SKUs lets the warehouse avoid stockouts without over‑investing in inventory.",
       "sources": [
         {
           "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
-          "page": 9
+          "page": 8
         },
         {
           "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
@@ -195,13 +195,13 @@
         },
         {
           "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
-          "page": 10
+          "page": 9
         }
       ],
       "abstained": false,
       "reason": null,
-      "mode": "extractive",
-      "model": null,
+      "mode": "groq",
+      "model": "openai/gpt-oss-120b",
       "retrieved": [
         {
           "rank": 1,
@@ -245,7 +245,7 @@
       "sources": [],
       "abstained": true,
       "reason": "live_data_request",
-      "mode": "extractive",
+      "mode": "groq",
       "model": null,
       "retrieved": [
         {

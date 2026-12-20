@@ -308,7 +308,12 @@ def retrieve_top_k(
 # ---------------------------------------------------------------------------
 
 CITATION_RE = re.compile(
-    r"\[\s*([^\[\],;]+?)\s*,\s*(?:pp?\.?|pages?)\s*(\d+)(?:\s*[-–]\s*\d+)?\s*\]",
+    r"[\[【]\s*([^\[\]【】,;]+?)\s*,\s*(?:pp?\.?|pages?)\s*(\d+)(?:\s*[-–]\s*\d+)?\s*[\]】]",
+    re.IGNORECASE,
+)
+
+PASSAGE_CITATION_RE = re.compile(
+    r"[\[【]\s*Passage\s*([\d]+)\s*,\s*(?:pp?\.?|pages?)\s*([\d]+)\s*[\]】]",
     re.IGNORECASE,
 )
 
@@ -359,6 +364,21 @@ def extract_citations(answer_text: str, retrieved_chunks: list[dict]) -> tuple[l
 
     valid_sources: list[dict] = []
     invalid: list[str] = []
+
+    # The model is sometimes trained to refer to the prompt labels instead of
+    # repeating the filename.  Accept those labels, but still validate that
+    # both rank and page correspond to an actually retrieved chunk.
+    for match in PASSAGE_CITATION_RE.finditer(answer_text or ""):
+        rank = int(match.group(1))
+        page = int(match.group(2))
+        candidate = next((c for c in retrieved_chunks if int(c.get("rank", 0)) == rank), None)
+        if candidate is not None and int(candidate["page"]) == page:
+            pair = {"source": candidate["source"], "page": page}
+            if pair not in valid_sources:
+                valid_sources.append(pair)
+        else:
+            invalid.append(match.group(0))
+
     for match in CITATION_RE.finditer(answer_text or ""):
         raw_name = match.group(1).strip().strip("`'\"*")
         page = int(match.group(2))
