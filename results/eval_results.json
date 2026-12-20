@@ -1,0 +1,286 @@
+{
+  "generated_at": "2026-12-20T18:56:59+00:00",
+  "mode": "extractive",
+  "top_k": 4,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vectorstore": {
+    "index_type": "FAISS IndexFlatIP (exact inner product = cosine similarity on L2-normalised vectors)",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dimension": 384,
+    "num_vectors": 170,
+    "built_at": "2026-12-20T18:41:52+00:00",
+    "chunks": 170,
+    "sources": [
+      "abc_eoq_rop_tire_retailer_2024.pdf",
+      "abc_xyz_qr_warehouse_policy_2026.pdf",
+      "rl_safety_stock_optimisation_2021.pdf"
+    ]
+  },
+  "tests": [
+    {
+      "test_id": "T1",
+      "kind": "explicite",
+      "question": "What is the definition of a Reorder Point (ROP)?",
+      "answer": "The implementation of the Reorder Point (ROP) technique is proposed using a mathematical formula (1) considering daily demand, delivery time, and safety stock. [abc_eoq_rop_tire_retailer_2024.pdf, p. 3] d. L + SS = ROP where: d: Daily demand; L: Lead time; SS: Security stock. [abc_eoq_rop_tire_retailer_2024.pdf, p. 3]",
+      "sources": [
+        {
+          "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+          "page": 3
+        }
+      ],
+      "abstained": false,
+      "reason": null,
+      "mode": "extractive",
+      "model": null,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.619,
+          "chunk_id": "C0020",
+          "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+          "page": 3,
+          "text": "d. L + SS = ROP (1) Where: • d: Daily demand • L: Lead time • SS: Security stock Applying this technique to a sample of the top 15 selling tire types allowed the determination of ideal inventory quantities, facilitating purchase planning, reducing storage costs, and avoiding stockout losses. The sample was chosen considering that those Stock Keeping Unit (SKU) were the only ones that did not generate a selling bottleneck. Regarding this technique, a macro designed in Excel was implemented in the company to calculate the Reorder Point (ROP) based on the type of tire"
+        },
+        {
+          "rank": 2,
+          "score": 0.6161,
+          "chunk_id": "C0019",
+          "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+          "page": 3,
+          "text": "Figure 2 shows the principal inputs, outputs, and the components of the improvement model. A. Logistics Warehouse Analysis The company currently manages its tire inventories in a rather unsystematic manner, resulting in inefficient purchasing processes. The lack of a thorough analysis of annual and daily demand has led to purchase orders based on historical experiences, generating obsolescence problems and possible stockouts. The implementation of the Reorder Point (ROP) technique is proposed using a mathematical formula (1) considering daily demand, delivery time, and safety stock. d"
+        },
+        {
+          "rank": 3,
+          "score": 0.5607,
+          "chunk_id": "C0110",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2,
+          "text": "ment that is not possible to fulfill with classical safety stock optimisation modelling where only safety stock level is optimised whilst order quantity rule being a priori predetermined based on a simple rule (such as base stock, (s, S) or (s, nQ) inventory policy). On the other hand, we find that RL suffers from high computational complexity, thus the benefits obtained from RL must be balanced against the time required to obtain solutions. This paper is organised as follows. First, a literature review is performed to identify existing safety stock optimisation methods and identify research gaps. RL is proposed as a potential method to address these problems. Second, we design a problem to test the RL methods and solve it analytically"
+        },
+        {
+          "rank": 4,
+          "score": 0.5509,
+          "chunk_id": "C0123",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 3,
+          "text": "[35] used Monte Carlo simulation to estimate safety stock correction factor φj that will then be fed into the analytical safety stock formulation. Glasserman and Tayur [8] combined analytical- and simulation- based optimisation, where the latter is used to run sensitivity analysis and adjust the solution proposed by the former subsequently. Schoenmeyr [28] used numerical simulations to estimate upper limit of demand in the absence of explicit capacity constraints. Simulation shows it is optimal to set the upper limits far downstream in the supply chain using limits slightly larger than the average demand. [25] used simulated annealing as a hybrid simulation-optimisation procedure to optimise safety stock and order quantity in a given MRP system"
+        }
+      ]
+    },
+    {
+      "test_id": "T2",
+      "kind": "explicite",
+      "question": "What is the role of safety stock in inventory management?",
+      "answer": "The objective of end-to-end safety stock placement is to calculate how much and where to keep extra stock across the whole supply chain to mitigate stockout risks due to supply and demand uncertainty. [rl_safety_stock_optimisation_2021.pdf, p. 1] The simplest formulation of the safety stock placement problem is the following: Minimise the total safety stock costs across all echelons in a supply chain, whilst ensuring that stockouts are prevented. [rl_safety_stock_optimisation_2021.pdf, p. 2] Over the years, safety stock placement has evolved to include more variables, capturing the various intricacies of supply chains. [rl_safety_stock_optimisation_2021.pdf, p. 2]",
+      "sources": [
+        {
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 1
+        },
+        {
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2
+        }
+      ],
+      "abstained": false,
+      "reason": null,
+      "mode": "extractive",
+      "model": null,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.7967,
+          "chunk_id": "C0106",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 1,
+          "text": "In this paper, we focus on the problem of end-to-end safety stock placement, which is a subset of the general inventory optimisation problem. The objective of end-to-end safety stock placement is to calculate how much and where to keep extra stock across the whole supply chain to mitigate stockout risks due to supply and demand uncertainty. The safety stock placement problem, also known as safety stock optimisation, has been studied for more than 60 years, starting from the two seminal papers of Simpson Jr [34] and Clark and Scarf [2]. Significant emphases have been put on deriving optimisation strategies with provable optimality, often at the expense of simplifying reality. Unfortunately, these limiting assumptions prevent industry adoption ([13])"
+        },
+        {
+          "rank": 2,
+          "score": 0.7099,
+          "chunk_id": "C0111",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2,
+          "text": "RL is proposed as a potential method to address these problems. Second, we design a problem to test the RL methods and solve it analytically. Next, we elaborate on the RL algorithmic design used to tackle the problem. Experimental results with the RL algorithms are analysed and discussed, followed by suggestions for future avenues of research. 2. Literature Review The simplest formulation of the safety stock placement problem is the following: Minimise the total safety stock costs across all echelons in a supply chain, whilst ensuring that stockouts are prevented. This problem has been studied for more than 60 years, starting from the two seminal papers (Simpson Jr [34] and Clark and Scarf [2])"
+        },
+        {
+          "rank": 3,
+          "score": 0.6819,
+          "chunk_id": "C0112",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2,
+          "text": "This problem has been studied for more than 60 years, starting from the two seminal papers (Simpson Jr [34] and Clark and Scarf [2]). Over the years, safety stock placement has evolved to include more variables, capturing the various intricacies of supply chains. We perform a literature review on safety stock optimisation papers from 1958 until early 2020. Two electronic databases were searched, Scopus and Web of Science using the following keywords. ”safety stock optimisation” OR ”safety stock placement” Several comprehensive surveys on safety stock optimisation have been written by [5], [33], [6], and [4]. There are two classes of methods in the literature, Guaranteed Service Model (GSM) and Stochastic Service Model (SSM), introduced by [34] and [2] respectively"
+        },
+        {
+          "rank": 4,
+          "score": 0.657,
+          "chunk_id": "C0072",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 8,
+          "text": "For each SKU group, the study established differentiated replenishment parameters order quantity (Q), reorder point (R), and safety stock (SS) using the same operational inputs (demand history, lead time profile, cost parameters, and service targets). In the illustrative dataset, service targets were tiered by value priority and uncertainty: A-related classes were assigned higher service levels than B- and C-related classes, and Z-related classes received additional protection due to higher demand variability. Figure 3 (Average Safety Stock by ABC–XYZ Class) shows the average buffer levels across classes and highlights the expected escalation of safety stock as both value exposure and demand uncertainty increase. Figure 3"
+        }
+      ]
+    },
+    {
+      "test_id": "T3",
+      "kind": "multi-passages",
+      "question": "How do demand variability and lead time together influence safety stock and stockout risk?",
+      "answer": "XYZ captures the operational consequence of uncertainty: higher variability increases the probability that demand during lead time will exceed expectations, which pushes the system toward stockouts unless reorder points and buffers are adjusted accordingly. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 13] Hence, safety stock is defined as inventory used to cover the lead time period (S Ij + T j -S j). [rl_safety_stock_optimisation_2021.pdf, p. 2] This variability profile implies that uncertainty is a practical driver of inventory performance and must be explicitly addressed in policy design; in particular, Z-class items are more prone to stockouts if reorder points and buffers do not adequately account for demand fluctuations and lead-time uncertainty. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 6]",
+      "sources": [
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 13
+        },
+        {
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2
+        },
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 6
+        }
+      ],
+      "abstained": false,
+      "reason": null,
+      "mode": "extractive",
+      "model": null,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.5739,
+          "chunk_id": "C0116",
+          "source": "rl_safety_stock_optimisation_2021.pdf",
+          "page": 2,
+          "text": "The differences mainly come from modifying the following safety stock formula originally proposed by [34]. S S j(z j, σj, S Ij, T j, S j) = zj × σ j × p S Ij + T j -S j (7) where z j = service level, or multiplier for standard deviation σ j of demand seen at node j; this affects how much demand bound would be covered, S Ij = service time of node j’s supplier, T j = processing time and S j = service time guaranteed to customer. Hence, safety stock is defined as inventory used to cover the lead time period (S Ij + T j -S j). The following are several variations of the safety stock formula in equation 7 proposed in the literature. Inderfurth [15] models a case where there might be multiple end customers with correlated demands"
+        },
+        {
+          "rank": 2,
+          "score": 0.5256,
+          "chunk_id": "C0090",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 13,
+          "text": "XYZ captures the operational consequence of uncertainty: higher variability increases the probability that demand during lead time will exceed expectations, which pushes the system toward stockouts unless reorder points and buffers are adjusted accordingly. When the proposed policy assigns higher service targets and larger buffers to high-value and/or high-variability groups, it reduces shortage risk where it is most costly and most likely to occur. This mechanism aligns with established insights that demand uncertainty and system imperfections can materially degrade service performance in continuous-review settings if not explicitly accounted for (Thiel, Hovelaque, & Hoa Vo, 2010)"
+        },
+        {
+          "rank": 3,
+          "score": 0.5197,
+          "chunk_id": "C0072",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 8,
+          "text": "For each SKU group, the study established differentiated replenishment parameters order quantity (Q), reorder point (R), and safety stock (SS) using the same operational inputs (demand history, lead time profile, cost parameters, and service targets). In the illustrative dataset, service targets were tiered by value priority and uncertainty: A-related classes were assigned higher service levels than B- and C-related classes, and Z-related classes received additional protection due to higher demand variability. Figure 3 (Average Safety Stock by ABC–XYZ Class) shows the average buffer levels across classes and highlights the expected escalation of safety stock as both value exposure and demand uncertainty increase. Figure 3"
+        },
+        {
+          "rank": 4,
+          "score": 0.5191,
+          "chunk_id": "C0067",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 6,
+          "text": "This variability profile implies that uncertainty is a practical driver of inventory performance and must be explicitly addressed in policy design; in particular, Z-class items are more prone to stockouts if reorder points and buffers do not adequately account for demand fluctuations and lead-time uncertainty."
+        }
+      ]
+    },
+    {
+      "test_id": "T4",
+      "kind": "reformulation",
+      "question": "How can a warehouse avoid running out of slow-moving items without over-investing in stock?",
+      "answer": "C-related classes support simplified control: lower value exposure allows smaller buffers and smaller order quantities, reducing holding costs without materially increasing financial risk. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 9] Meanwhile, low-value but volatile items (e.g., CZ = 16 SKUs) indicate that even when financial exposure per item is limited, demand uncertainty can still trigger repeated stockouts unless a minimum buffer and appropriate reorder logic are applied. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 7] By aligning buffer levels and reorder triggers with item value and uncertainty, the proposed design concentrates control efforts on the most impactful and risky SKU groups, while maintaining cost efficiency for lower-priority items. [abc_xyz_qr_warehouse_policy_2026.pdf, p. 10]",
+      "sources": [
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 9
+        },
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 7
+        },
+        {
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 10
+        }
+      ],
+      "abstained": false,
+      "reason": null,
+      "mode": "extractive",
+      "model": null,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.7035,
+          "chunk_id": "C0076",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 9,
+          "text": "1. Z-related classes require larger buffers: safety stock rises consistently from X to Y to Z within the same value tier (e.g., AZ > AY > AX; BZ > BY > BX), reflecting the effect of demand uncertainty. 2. A-related classes are controlled more tightly: higher service targets are reflected in higher reorder points and larger buffers, which reduce the likelihood of stockouts for financially critical items. 3. C-related classes support simplified control: lower value exposure allows smaller buffers and smaller order quantities, reducing holding costs without materially increasing financial risk. 4"
+        },
+        {
+          "rank": 2,
+          "score": 0.6688,
+          "chunk_id": "C0078",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 10,
+          "text": "These findings demonstrate that classification can be operationalized into differentiated inventory policies that explicitly manage the cost–service trade-off. By aligning buffer levels and reorder triggers with item value and uncertainty, the proposed design concentrates control efforts on the most impactful and risky SKU groups, while maintaining cost efficiency for lower-priority items. Before–After Performance Evaluation (Cost, Stockout, Service Level) The third set of evidence evaluates performance under the baseline (existing) policy versus the proposed (class-based) policy using a before–after KPI comparison"
+        },
+        {
+          "rank": 3,
+          "score": 0.6604,
+          "chunk_id": "C0068",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 7,
+          "text": "Table 3. Combined ABC–XYZ Matrix (SKU Count by Class). X Y Z Total A 10 6 2 18 B 14 10 6 30 C 30 26 16 72 Total 54 42 24 120 As presented in Table 3, the combined ABC–XYZ matrix clarifies distinct inventory-control priorities across SKU groups. High-value but stable items (e.g., AX = 10 SKUs) justify strict control primarily due to their value exposure, whereas high-value and highly variable items (e.g., AZ = 2 SKUs) represent critical risk points by combining both cost impact and uncertainty. Meanwhile, low-value but volatile items (e.g., CZ = 16 SKUs) indicate that even when financial exposure per item is limited, demand uncertainty can still trigger repeated stockouts unless a minimum buffer and appropriate reorder logic are applied"
+        },
+        {
+          "rank": 4,
+          "score": 0.6545,
+          "chunk_id": "C0071",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 8,
+          "text": "These findings justify a class-based inventory control approach: treating all SKUs with a single uniform policy is unlikely to be cost-effective. High-value and/or high-variability groups (e.g., A and Z-related classes) should receive tighter replenishment control and differentiated service targets, while low-risk groups can be managed with lower control intensity. This directly supports the study objective of using classification to guide differentiated inventory policies. Class-Based Inventory Policy Parameters (Q, R, Safety Stock) The second set of evidence comes from the class-based inventory control design derived from the ABC–XYZ grouping"
+        }
+      ]
+    },
+    {
+      "test_id": "T5",
+      "kind": "absente",
+      "question": "What is the current live unit price and SKU stock count for Supplier X in our ERP?",
+      "answer": "I do not have sufficient information in the provided documents to answer this question.",
+      "sources": [],
+      "abstained": true,
+      "reason": "live_data_request",
+      "mode": "extractive",
+      "model": null,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.5871,
+          "chunk_id": "C0063",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 5,
+          "text": "Finally, the proposed policy is evaluated against the existing policy using a before–after comparison on KPIs, including total inventory cost components (ordering and holding costs, and stockout-related indicators where available), stockout incidence, and service level measures; sensitivity checks may be conducted to assess robustness under alternative service targets or lead-time scenarios. RESULT AND DISCUSSION SKU Inventory Profile and ABC–XYZ Classification The evidence was derived from SKU-level warehouse records (issues/dispatch, on-hand, and master data) for 120 finished-goods SKUs over 12 months"
+        },
+        {
+          "rank": 2,
+          "score": 0.555,
+          "chunk_id": "C0057",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 3,
+          "text": "RESEARCH METHOD The unit of analysis in this study is the finished-goods inventory system in the distribution warehouse of Manufacturing Company X, with the stock keeping unit (SKU)"
+        },
+        {
+          "rank": 3,
+          "score": 0.5288,
+          "chunk_id": "C0046",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 1,
+          "text": "Analysis was conducted by (1) classifying items using ABC (annual usage value) and XYZ (demand variability), (2) translating classes into differentiated service targets and continuous-review policy parameters (order quantity, reorder point, and safety stock), and (3) evaluating performance using a before–after KPI comparison between the baseline and proposed policies. Findings: The results show strong value concentration and heterogeneous demand variability across SKUs, supporting differentiated control. The proposed policy reduces total inventory cost from IDR 8.75 billion to IDR 8.10 billion (-7.4%), decreases stockout incidents from 96 to 52 (-45.8%), and increases service level from 92.4% to 96.1% (+4.0 percentage points)"
+        },
+        {
+          "rank": 4,
+          "score": 0.5265,
+          "chunk_id": "C0079",
+          "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+          "page": 10,
+          "text": "The evaluation uses consistent definitions for total inventory cost and its components (ordering and holding), shortage performance (stockout incidents and stockout rate), and customer-service performance (service level). In the illustrative scenario, the KPI window is one year, reflecting typical annual planning and reporting cycles. Figure 4 compares the headline KPIs (total cost, stockouts, and service level) between baseline and proposed policies, while Figure 5 shows the cost breakdown (ordering vs holding), clarifying where cost changes occur. Figure 4. Safety stock distribution by class (boxplot/bar chart). Figure 5. Cost Breakdown: Baseline vs Proposed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Core RAG pipeline
+pymupdf>=1.24.0            # PDF loading + page-level text extraction (Step 1 & 2)
+langchain-text-splitters>=0.3.0   # RecursiveCharacterTextSplitter (Step 3)
+sentence-transformers>=3.0.0      # all-MiniLM-L6-v2 embeddings (Step 4)
+faiss-cpu>=1.9.0           # local vector store (Step 5 & 6)
+numpy>=1.26.0
+
+# Answer generation (Step 8)
+groq>=0.13.0               # Groq API client (optional: app falls back to extractive mode without a key)
+python-dotenv>=1.0.0       # loads GROQ_API_KEY from .env
+
+# User interface
+streamlit>=1.40.0

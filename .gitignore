@@ -1,0 +1,29 @@
+# Secrets - never commit these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit / IDE / OS
+.streamlit/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local scratch files (evaluation output and screenshots are tracked on purpose)
+*.tmp

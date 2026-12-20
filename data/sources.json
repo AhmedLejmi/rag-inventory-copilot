@@ -1,0 +1,69 @@
+{
+  "corpus": "Inventory & Supply-Chain Copilot - documentary corpus",
+  "domain": "Industrial engineering / supply-chain and inventory management",
+  "language": "English",
+  "total_documents": 3,
+  "total_pages": 37,
+  "page_count_note": "Page counts are the physical page counts of the PDF files stored in data/corpus/ (3 documents, 37 pages, within the required 15-40 pages).",
+  "documents": [
+    {
+      "filename": "abc_xyz_qr_warehouse_policy_2026.pdf",
+      "title": "Optimization of Warehouse Inventory Policy Using ABC-XYZ Analysis and the (Q,R) Model to Reduce Total Inventory Cost and Stockouts",
+      "authors": ["Yuyun Yuniar Rohmatin", "Bambang Dwinanto"],
+      "year": 2026,
+      "venue": "Jurnal Ilmiah Teknik (JUIT), Vol. 5, No. 1, January 2026, pp. 206-222, ISSN 2828-6936 / 2828-6901",
+      "format": "PDF (text-extractable, no OCR)",
+      "pages": 17,
+      "url": "https://journal.admi.or.id/index.php/JUIT/article/view/1236",
+      "pdf_url": "https://pdfs.semanticscholar.org/9def/69cc6eb1f1245dcbbfc108ea99620341f167.pdf",
+      "access": "Open-access journal article, publicly available. Used for academic coursework with full citation.",
+      "sha256": "b5ca7600d8a8901f3f1b6c32cb1887ab252abb082fe7357f892fb71ed69ace16",
+      "topics": [
+        "ABC classification (annual usage value)",
+        "XYZ classification (coefficient of variation of demand)",
+        "ABC-XYZ matrix and differentiated service levels",
+        "Safety stock, reorder point and order quantity by class",
+        "Stockout incidents, service level, cycle counting, periodic ABC-XYZ refresh"
+      ]
+    },
+    {
+      "filename": "abc_eoq_rop_tire_retailer_2024.pdf",
+      "title": "Improvement Model for Inventory Management with the use of the ABC Classification, Economic Lot (EOQ) and Reorder Point (ROP) in a tire retailing company",
+      "authors": ["Ilan Daniel Comitre-Cornejo", "Pedro Marcelo Lopez-Casas", "Jorge Antonio Corzo-Chavez"],
+      "year": 2024,
+      "venue": "22nd LACCEI International Multi-Conference for Engineering, Education and Technology, San Jose, Costa Rica, July 2024. DOI: 10.18687/LACCEI2024.1.1.351",
+      "format": "PDF (text-extractable, no OCR)",
+      "pages": 8,
+      "url": "https://laccei.org/LACCEI2024-CostaRica/full-papers/Contribution_351_final_a.pdf",
+      "pdf_url": "https://laccei.org/LACCEI2024-CostaRica/full-papers/Contribution_351_final_a.pdf",
+      "access": "Open-access conference proceedings paper (LACCEI), publicly available. Used for academic coursework with full citation.",
+      "sha256": "47e2b3f231da4523cca9c2c1015809bec9c2da5000d7b3fdb0cfe14f02557f9c",
+      "topics": [
+        "Reorder Point formula ROP = d x L + SS",
+        "Economic Order Quantity (EOQ) formula and total logistic cost",
+        "ABC classification and warehouse reorganisation",
+        "Dead stock, obsolescence and stockout losses"
+      ]
+    },
+    {
+      "filename": "rl_safety_stock_optimisation_2021.pdf",
+      "title": "Reinforcement Learning Provides a Flexible Approach for Realistic Supply Chain Safety Stock Optimisation",
+      "authors": ["Edward Elson Kosasih", "Alexandra Brintrup"],
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2107.00913v1 [cs.MA], 2 July 2021, 12 pages",
+      "format": "PDF (text-extractable, no OCR)",
+      "pages": 12,
+      "url": "https://arxiv.org/abs/2107.00913",
+      "pdf_url": "https://arxiv.org/pdf/2107.00913",
+      "access": "Public arXiv preprint (arXiv perpetual non-exclusive licence to distribute). Used for academic coursework with full citation.",
+      "sha256": "16db4bf687d3d1be78d85296d32317b9f802eeed391768bb5a15ec635e48f7fe",
+      "topics": [
+        "Definition and formula of safety stock (z x sigma x square root of lead-time coverage)",
+        "Safety stock placement across supply-chain echelons",
+        "Demand and supply uncertainty, stockout risk, service level",
+        "Guaranteed-service model, base-stock and (s, S) / (s, nQ) policies",
+        "Reinforcement learning for joint safety stock and order quantity optimisation"
+      ]
+    }
+  ]
+}

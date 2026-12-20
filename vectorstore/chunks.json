@@ -1,0 +1,1022 @@
+[
+  {
+    "chunk_id": "C0001",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "Improvement Model for Inventory Management with the use of the ABC Classification, Economic Lot (EOQ) and Reorder Point (ROP) in a tire retailing company Ilan Daniel Comitre-Cornejo, Bsc1 , Pedro Marcelo Lopez-Casas, Bsc2 , Jorge Antonio Corzo-Chavez, Msc3 1,2,3 Universidad de Lima, Perú, 20190608@aloe.ulima.edu.pe, 20191142@aloe.ulima.edu.pe, jacorzo@ulima.edu.pe Abstract–The global tire marketing sector faced disruptions due to the pandemic, affecting production and demand. The recovery, driven by economic revival and increased vehicle demand, especially in strategic countries like China, the US, and the EU, is evident. In Peru, the tire trade sector mirrors global trends, with sustained growth linked to increased car sales"
+  },
+  {
+    "chunk_id": "C0002",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "In Peru, the tire trade sector mirrors global trends, with sustained growth linked to increased car sales. The investigated company, operating for over two decades, engages in stores, distribution, fleet, and web businesses. 85% of purchases come from foreign suppliers, mainly Brazil and Germany. Despite pandemic challenges, the company maintained and exceeded pre-pandemic sales since August 2021. However, inventory management remains a challenge, impacting customer satisfaction and sales. This research project aims to demonstrate that implementing an inventory management improvement model enhances company productivity and efficiency"
+  },
+  {
+    "chunk_id": "C0003",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "This research project aims to demonstrate that implementing an inventory management improvement model enhances company productivity and efficiency. Specific objectives include reviewing supply management in Peru's tire sector, analyzing inventory management issues, proposing engineering-based solutions, and validating the proposed solution's economic feasibility. Some of the most significant results obtained include a 30.6% improvement in total logistic costs, a 15% enhancement in average customer response time, and a current net benefit of approximately $200,000. Focusing on light vehicle tire sales, the project employs a correlational-descriptive approach with experimental design to manipulate independent variables"
+  },
+  {
+    "chunk_id": "C0004",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "Limitations include data collection challenges from the company and infrequent analysis of inventory-related procedures. Key performance indicators (KPIs) like high inventory turnover, idle inventory, and total logistic cost are identified as challenges. The project addresses these challenges to enhance operational efficiency and company profitability. Keywords: Reorder Point, Economic Lot, ABC Classification, SCM, inventory management, tire company. I. INTRODUCTION The global tire market faced disruptions due to the pandemic, impacting production and demand. As restrictions eased, tire demand gradually recovered, driven by economic revival and increased vehicle demand in key countries"
+  },
+  {
+    "chunk_id": "C0005",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "As restrictions eased, tire demand gradually recovered, driven by economic revival and increased vehicle demand in key countries. In Peru, the tire trade sector follows global trends, experiencing sustained growth tied to increased car sales. The investigated company, operating for over two decades, engages in stores, distribution, fleet, and web businesses. 85% of purchases come from foreign suppliers, mainly Brazil and Germany. Despite pandemic challenges, the company maintained and exceeded pre-pandemic sales since August 2021. However, inventory management remains a challenge, impacting customer satisfaction and sales. This research project aims to demonstrate that implementing an inventory management improvement model enhances company productivity and efficiency"
+  },
+  {
+    "chunk_id": "C0006",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "This research project aims to demonstrate that implementing an inventory management improvement model enhances company productivity and efficiency. Specific objectives include reviewing supply management in Peru's tire sector, analyzing inventory management issues, proposing engineering-based solutions, and validating the proposed solution's economic feasibility. Focusing on light vehicle tire sales, the project employs a correlational-descriptive approach with experimental design to manipulate independent variables. Limitations include data collection challenges from the company and infrequent analysis of inventory-related procedures. Key performance indicators (KPIs) like high inventory turnover, idle inventory, and total logistic cost are identified as challenges"
+  },
+  {
+    "chunk_id": "C0007",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "Key performance indicators (KPIs) like high inventory turnover, idle inventory, and total logistic cost are identified as challenges. The project addresses these challenges to enhance operational efficiency and company profitability. A. Literature Review A systematic literature review (SLR) emerges as an essential tool, providing clarity on key concepts and comprehensive access to previous research. This approach, consisting of three fundamental stages, spans initial exploration to result disclosure, playing a crucial role in formulating solution proposals. The research focuses on optimizing inventory management to reduce the total logistic cost (TLC), aiming to improve business profitability and efficiency"
+  },
+  {
+    "chunk_id": "C0008",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "The methodology involves careful selection of scientific articles, limiting age to five years, prioritizing Q1 and Q2 journals based on SJR classification, and focusing on Scopus or Web of Science databases. Specific filters related to ABC classification, economic order quantity (EOQ), and reorder point (ROP) were incorporated. The filtering phase used key questions, emphasizing the importance of supply management, ABC methodology, advantages of ABC classification in inventory, and the relationship between inventory management and business profitability. These criteria allowed the selection of 40 articles using the PRISMA Diagram, ensuring transparency in the search and selection process. Classification of articles by journal quartiles and research type adds layers of analysis"
+  },
+  {
+    "chunk_id": "C0009",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 1,
+    "text": "Classification of articles by journal quartiles and research type adds layers of analysis. Most selected articles are in Q1 ISBN: 978-628-95207-8-1. ISSN: 2414-6390. Digital Object Identifier: 10.18687/LACCEI2024.1.1.351"
+  },
+  {
+    "chunk_id": "C0010",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "and Q2 quartiles, indicating high-quality sources. The research type analysis reveals a predominance of case studies, offering a detailed view of practical applications. Keyword-based analysis highlights influential terms such as \"ABC CLASSIFICATION,\" \"EOQ,\" \"ROP,\" \"TIRE INDUSTRY,\" \"SCM,\" and \"INVENTORY MANAGEMENT.\" These keywords evidence key thematic areas explored in the SLR. Typologies like Supply Chain Management, ABC Classification, SCM and ABC, and Economic Order Quantity and Reorder Point offer a framework for understanding and categorizing articles. The referenced articles applied techniques proposed in this research, demonstrating successful outcomes"
+  },
+  {
+    "chunk_id": "C0011",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "The referenced articles applied techniques proposed in this research, demonstrating successful outcomes. As highlighted by Asad & Siddiqui (2019) [1], the implementation of Supply Chain Management (SCM) tools within a company aims at enhancing various aspects, including quantity, time, quality, and costs. In a 2019 study focused on a motorcycle parts trading company (Hanafi, Mardin, Asmal, Setiawan, and Wijaya, 2019) [2], the reorganization of the warehouse based on ABC classification proved effective. Placing high-consumption materials closer to the entrance significantly reduced workers' annual walking distance and the time required to pick specific customer-requested parts"
+  },
+  {
+    "chunk_id": "C0012",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "According to Eksler, Aviram, Elalouf, and Kamble (2019) [3], the implementation of a standard Economic Order Quantity (EOQ) model is deemed straightforward, even when dealing with products exhibiting purely constant demand. Contrastingly, a 2020 study addressing policies in companies trading perishable products (Emre, Ulku, and Saeed, 2020) [4] suggests that while implementing Reorder Point (ROP) is common, it may not always be the optimal policy. The authors advocate for considering policies related to delivery time, as they could exert a more significant influence on cost reduction within a business. Numerous authors underscore the significance of optimizing inventory control through diverse tools or policies"
+  },
+  {
+    "chunk_id": "C0013",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "Numerous authors underscore the significance of optimizing inventory control through diverse tools or policies. As noted by Benssoussan, Skaaning, and Turi (2018) [5], the continuous exploration of different inventory control and optimization strategies is evident in numerous articles and research. In recent years, companies are increasingly focused on maximizing inventory management to substantially reduce costs and achieve heightened productivity and profitability. In summary, the SLR in this research represents a rigorous and structured approach to gather essential information on inventory management. Emphasizing source quality, specific filters, and detailed quartile and research type analysis contribute to the review's robustness and relevance"
+  },
+  {
+    "chunk_id": "C0014",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "Emphasizing source quality, specific filters, and detailed quartile and research type analysis contribute to the review's robustness and relevance. This methodical approach lays the groundwork for a well-founded and applicable improvement proposal in the realm of business logistics and inventory management II. PROBLEM Detailed analysis of the Total Logistic Cost (TLC) as a percentage of sales reveals a significant technical gap in the company compared to the sector. While the sector's TLC indicator represents 3% of sales, the company shows a current value of 5%, revealing a 2% discrepancy"
+  },
+  {
+    "chunk_id": "C0015",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "While the sector's TLC indicator represents 3% of sales, the company shows a current value of 5%, revealing a 2% discrepancy. This difference, translating to a 40% improvement opportunity, is accentuated considering the economic impact of the vehicle and auto parts sales sector on the country's GDP and is presented in figure 1. Quantitatively, operational surcharges due to inefficient inventory management practices are evident. Dead stock storage costs represent 12% of the company's total inventory, approximately $ 27,000. Comparatively, the tire marketing sector maintains this indicator around 10%, indicating room for improvement for the company"
+  },
+  {
+    "chunk_id": "C0016",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 2,
+    "text": "Comparatively, the tire marketing sector maintains this indicator around 10%, indicating room for improvement for the company. Additionally, the lack of synchronization between orders and sales results in extra costs for closing sales without stock, representing 13% of annual purchases, approximately $ 13,500. While common in the sector, there is room for optimization. This qualitative analysis is complemented by identifying various missed opportunity costs, mainly associated with stockouts. Estimated losses from these missed operations Fig 1. Diagram of the linkage of causes, problems, and techniques."
+  },
+  {
+    "chunk_id": "C0017",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "represent a 10% loss in annual sales, equivalent to $ 28,052 in margin. While the company does not keep an exact record of these losses, the comparison with the sector highlights a significant margin for improvement. Root cause determination is conducted through a problem tree, identifying issues related to inventory management and their main drivers. These root causes, linked to the project's independent variables, set the foundation for the objective tree. The latter guides research objectives toward implementing economic order quantity (EOQ) analysis, reorder point (ROP), and ABC classification as key tools to optimize inventory management and reduce total storage costs"
+  },
+  {
+    "chunk_id": "C0018",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "The company ultimately aims to increase the efficiency of its inventory management to reduce costs and boost profitability. The selected tools, along with root cause identification and research objectives, constitute a comprehensive approach to address current challenges and significantly improve logistical and economic processes III. METHODOLOGY Efficiency in logistics management and supply chain optimization is critical for any company seeking to enhance performance and reduce costs. In this context, this chapter focuses on proposing specific strategies for improving logistical processes in a company dedicated to tire distribution. Figure 2 shows the principal inputs, outputs, and the components of the improvement model. A"
+  },
+  {
+    "chunk_id": "C0019",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "Figure 2 shows the principal inputs, outputs, and the components of the improvement model. A. Logistics Warehouse Analysis The company currently manages its tire inventories in a rather unsystematic manner, resulting in inefficient purchasing processes. The lack of a thorough analysis of annual and daily demand has led to purchase orders based on historical experiences, generating obsolescence problems and possible stockouts. The implementation of the Reorder Point (ROP) technique is proposed using a mathematical formula (1) considering daily demand, delivery time, and safety stock. d"
+  },
+  {
+    "chunk_id": "C0020",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "d. L + SS = ROP (1) Where: • d: Daily demand • L: Lead time • SS: Security stock Applying this technique to a sample of the top 15 selling tire types allowed the determination of ideal inventory quantities, facilitating purchase planning, reducing storage costs, and avoiding stockout losses. The sample was chosen considering that those Stock Keeping Unit (SKU) were the only ones that did not generate a selling bottleneck. Regarding this technique, a macro designed in Excel was implemented in the company to calculate the Reorder Point (ROP) based on the type of tire"
+  },
+  {
+    "chunk_id": "C0021",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "TABLE I TOP 15 SELLING TIRE TYPES Description Annual Demand Tire 6.50-13-06 G8 Goodyear 15,880 Tire 185/70R14 Eagle Ventura 88H Goodyear 4,869 Tire 185/70R13 Eagle Ventura 86H Goodyear 3,374 Tire 185/70R14 Assurance MaxLife 88H Goodyear 3,302 Tire 185/70R13 Edge Touring 86T Kelly 2,389 Tire 185/70R14 Edge Touring 88T Kelly 2,292 Tire 185/65R15 Assurance 88T Goodyear 2,291 Tire 185/70R13 Assurance MaxLife 86T Goodyear 2,162 Tire 185/65R14 Assurance MaxLife 86H Goodyear 1,191 Tire 175/65R14 Assurance MaxLife 86H Goodyear 903 Tire 205/55R16 Edge Sport 91V Kelly 789 Tire 11R22.5 AMS Steelmark 773 Tire 265/70R16 Wrangler Armortrac 112T Goodyear 744 Tire 7.00-15-10 Caminera Goodyear 714 Tire 5.50R13LT 10PR 94/93P V888 Vitour 704 The results demonstrated substantial improvements in the"
+  },
+  {
+    "chunk_id": "C0022",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "744 Tire 7.00-15-10 Caminera Goodyear 714 Tire 5.50R13LT 10PR 94/93P V888 Vitour 704 The results demonstrated substantial improvements in the efficiency of purchasing and storage processes"
+  },
+  {
+    "chunk_id": "C0023",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 3,
+    "text": "The widespread implementation of this tool is expected to provide the company with a robust indicator for order planning and effective warehouse management. B. Purchasing Policy The company lacks an annual purchasing schedule, resulting in poorly planned orders based on historical data or specific customer requests. This lack of planning leads to the potential for exceeding actual demand, generating increased storage costs. The implementation of the Economic Order Quantity (EOQ) tool is proposed to establish the optimal quantity per order. Applying this technique to the top 15 demanded tire Fig 2. Implementation method of the proposed general model."
+  },
+  {
+    "chunk_id": "C0024",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 4,
+    "text": "models, ideal quantities were calculated to minimize inventory-associated costs using a formula. (2) √ 2DS CI= EOQ (2) Where: • D: Annual demand • S: Average cost per order • C: Unit cost • I: Inventory holding cost The implementation of the EOQ-based purchasing policy is expected to reduce storage costs and optimize the quantity of annual orders, avoiding excess inventory and stockout losses. Just like with the ROP technique, a macro was implemented for the Economic Order Quantity (EOQ) calculation to perform various calculations. C. Product Analysis Disorganization in tire distribution in the warehouse leads to location problems and lost sales. The implementation of ABC classification is proposed to organize products based on their importance in sales"
+  },
+  {
+    "chunk_id": "C0025",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 4,
+    "text": "The implementation of ABC classification is proposed to organize products based on their importance in sales. ABC classification involves analyzing sales to categorize products into three groups based on importance (A, B and C). This classification is expected to allow warehouse rearrangement, prioritizing the most relevant products. The implementation of ABC classification translates into an estimated 15% improvement in the average time an operator takes to pick an order from the warehouse. The reorganization of storage space should streamline processes and reduce costs and increase sells. The adoption of these logistical optimization strategies promises to significantly improve tire supply chain efficiency"
+  },
+  {
+    "chunk_id": "C0026",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 4,
+    "text": "The adoption of these logistical optimization strategies promises to significantly improve tire supply chain efficiency. The combination of mathematical formulas, purchasing policies, and product analysis provides the company with a comprehensive approach to maximize operational efficiency and reduce logistical costs. The successful implementation of these proposals can make a difference in a competitive market, ensuring agile and efficient logistics management. In contrast to the other techniques, a simulation was conducted using the Arena program to compare the current situation with the proposed improvement, aiming to showcase the enhancement in lead times. IV"
+  },
+  {
+    "chunk_id": "C0027",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 4,
+    "text": "IV. INNOVATIVE PROPOSAL As previously mentioned, the company is lagging behind its competitors in terms of Total Logistics Cost (TLC) as a percentage of sales. In order to propose a new model demonstrating significant improvements with the application of the tools explained earlier, it was necessary to conduct simulations or implementations, depending on the component. The following details each component's proposal to showcase the effectiveness of the tools. Component 1: Logistics Warehouse Analysis The first component aims to demonstrate that the use of the Reorder Point (ROP) tool can reduce storage costs. By applying the mathematical formula in the Excel-developed macro, presented in figure 3, the optimal inventory quantity per tire type for placing an order can be calculated. Fig 3"
+  },
+  {
+    "chunk_id": "C0028",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 4,
+    "text": "Fig 3. ROP Calculation Excel-developed macro With this value, the new Storage Cost can be determined using the following formula (3): SC= (Q 2 + SS) x C x I (3) Where: • SC: Storage Cost • Q: Minimum stock to place an order • SS: Security Stock • C: Unit Cost • I: Storage cost (%) *Company says that manages a 2% storage cost Component 2: Purchasing Policy Similar to Component 1, an Excel macro will be utilized to apply the Economic Order Quantity (EOQ) tool with its corresponding mathematical formula. The macro can be visualized in figure 4. Fig 4. EOQ Calculation Excel-developed macro"
+  },
+  {
+    "chunk_id": "C0029",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 5,
+    "text": "In this case, the key performance indicator to improve is the Total Logistics Cost, following the formula (4): TLC= D Qx S+ (Q 2 + SS) x C x I (4) Where: • TLC: Total Logistic Cost • D: Annual demand • Q: Economic Order Quantity • S: Costo of placing an order • SS: Security Stock • C: Unit Cost • I: Storage cost (%) Upon determining the Economic Order Quantity (EOQ), a new order frequency for the company can be calculated to meet the annual tire demand. Consequently, this approach enables a reduction in the cost per order, leading to a decrease in the overall logistics cost. Component 3: Product Analysis The third component involves implementing the ABC Classification tool. The proposed model, represented in figures 5 and 6, includes a warehouse reorganization to reduce service times"
+  },
+  {
+    "chunk_id": "C0030",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 5,
+    "text": "The proposed model, represented in figures 5 and 6, includes a warehouse reorganization to reduce service times. Initially, an exhaustive analysis of the warehouse and tire locations was conducted. The proposed layout prioritizes Type A tires, placing them closer to the warehouse door, while other tire types are positioned farther away to achieve shorter service times. Fig 5. Actual warehouse distribution Fig 6. New warehouse distribution Additionally, a simulation of times was carried out using Arena software. This model aided in gaining a better understanding of all processes within the company and, most importantly, allowed for a realistic time measurement in the event of a complete warehouse reorganization. The whole simulation is presented in figure 7"
+  },
+  {
+    "chunk_id": "C0031",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 5,
+    "text": "The whole simulation is presented in figure 7. To prove that there was going to be an improvement in service time, a total of 40-time measurements were made on a Saturday within the company's warehouse and compared with the results of the 40 repetitions of the simulation in the Arena program."
+  },
+  {
+    "chunk_id": "C0032",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 6,
+    "text": "IV. RESULTS In the economic evaluation of the project, a detailed comparison was made between two financial scenarios: one without improvements and another incorporating the necessary $ 20,446 investment for the proposed solutions. It is crucial to mention that the investment would be fully financed with internal funds, avoiding external financing. The Shareholder Opportunity Cost (COK) was calculated to determine financial indicators related to the improvement. With an annual COK of 20.40% and a monthly COK of 1.54%, it was incorporated into the analysis of the company's economic flow with the proposed improvements"
+  },
+  {
+    "chunk_id": "C0033",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 6,
+    "text": "Financial indicators of the economic flow with improvements: • Economic Net Present Value (NPV): $ 416,736 • Internal Rate of Return (IRR): 378% • Benefit-Cost Ratio (B/C R): 21.38 • Payback Period (PP): 0.27 months or 7.98 days These indicators reflect the project's financial robustness. The positive NPV, exceeding half millions of dollars ($), and the IRR of 378% indicate high profitability. The B/C R shows that the investment is highly profitable, and the PP reveals that the investment recovers in approximately 8 days, a manageable duration given the company's current billing. Considering both economic scenarios, the specific benefits of implementing tools like ABC Classification, ROP Macro, and EOQ Macro are highlighted: A"
+  },
+  {
+    "chunk_id": "C0034",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 6,
+    "text": "ABC Classification - 16.67% increase in tire sales to individuals, representing 30% of total sales. B. ROP (Reorder Point) - 47% reduction in storage costs, constituting 40% of the total logistic cost. C. EOQ (Economic Lot) - 30.60% reduction in total logistic cost. Once the net benefit attributable to the improvement (increases in sales and savings in costs) is calculated, a new economic flow with encouraging financial indicators is generated: Indicators of the economic flow of the net benefit of the proposal: • NPV: $ 289,442 • IRR: 262% • B/C R: 15.16 • PP: 0.38 months or 11.27 days This new analysis confirms the financial viability of the proposed improvement"
+  },
+  {
+    "chunk_id": "C0035",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 6,
+    "text": "Additionally, a sensitivity analysis of the NPV considering scenarios where the improvement does not reach 100% implementation was conducted. After 1000 iterations, the probability of a favorable NPV between $ 12,530 and $ 286,410, with a 90% probability of occurrence, was evaluated. The results support the project's strength. A detailed analysis of the results after implementing improvements in the company has revealed substantial positive impacts on its productivity and efficiency. Each addressed component in the optimization process has significantly contributed to overall improvement in logistical processes and, consequently, the company's economic outcomes. Fig 7. Arena simulation model with ABC Classification"
+  },
+  {
+    "chunk_id": "C0036",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "A. Component 1: Logistics Warehouse Analysis The application of the ROP tool has generated notable improvements, notably a 47.4% reduction in storage costs. This tool has not only optimized the essential tire quantities in inventory, avoiding stockouts and minimizing costs, but has also highlighted the need for a more in-depth logistics analysis in the warehouse. By correcting overstock and loss issues, the implementation of the ROP tool has led to more efficient inventory management and increased agility in purchasing and storage processes"
+  },
+  {
+    "chunk_id": "C0037",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "TABLE II EVOLUTION OF THE STORAGE COSTS DURING THE IMPLEMENTATION OF ROP Month Phase Storage costs 1 As Is 27,794 2 Transition 22,743 3 Transition 17,888 4 To Be 14,626 TABLE III STORAGE COSTS COMPARATIVE Description As Is To Be Real Storage Cost 27,794 14,626 14,626 B. Component 2: Purchasing Policy The implementation of EOQ has had a significant impact, with a 30.6% reduction in Total Logistic Cost. The previous lack of an established purchasing policy led the company to place excessive orders, relying solely on historical data and sales forecasts. The introduction of EOQ has allowed the determination of ideal quantities per tire type in each order, optimizing costs associated with inventory"
+  },
+  {
+    "chunk_id": "C0038",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "The introduction of EOQ has allowed the determination of ideal quantities per tire type in each order, optimizing costs associated with inventory. This implementation has contributed not only to more effective purchasing management but also to the reduction of unnecessary expenses in logistics and storage. TABLE IV TOTAL COST LOGISTIC COMPARATIVE Description As Is To Be Real Total Logistic Cost (TLC) 173,134 120,135 120,135 C. Component 3: Product Analysis ABC Classification, considering the Pareto principle and classifying tire types based on their sales volume, has improved the average order picking time by 36.5%. The initial disorganization in the location of tire models has been corrected, optimizing staff efficiency and significantly reducing waiting times for customers"
+  },
+  {
+    "chunk_id": "C0039",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "The implementation of ABC Classification has provided a more organized structure in the warehouse, improving the overall purchasing experience for customers and contributing to operational efficiency. TABLE V AVERAGE TIME PER SERVICE COMPARATIVE Description Indicator As Is To Be Real Improvement ABC Classification Average time per service 13.5 8.7 8.57 36.50% V. DISCUSSION AND CONCLUSIONS The literature review cites articles supporting the positive impact of implementing Supply Chain Management (SCM) tools in inventory management. Asad & Siddiqui (2019) [1] emphasize SCM's goal of improving quantity, time, quality, and costs, aligning with the proposed EOQ, ROP, and ABC Classification tools"
+  },
+  {
+    "chunk_id": "C0040",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "A 2019 study on ABC Classification in a motorcycle parts company (Hanafi et al.) [2] demonstrates worker time reduction and potential sales increase through warehouse reorganization. Both studies highlight EOQ and ROP for minimizing inventory costs. Implementing a standard EOQ model, as suggested by Eksler et al. (2019) [3], is straightforward, as applied in this research using a known mathematical formula. Contrarily, a 2020 study (Emre et al.) [4] questions the always-optimal nature of ROP policies, but the current research shows reduced storage costs through ROP implementation. Authors like Benssoussan et al. (2018) [5] stress inventory control optimization for cost reduction, productivity, and profitability"
+  },
+  {
+    "chunk_id": "C0041",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "Authors like Benssoussan et al. (2018) [5] stress inventory control optimization for cost reduction, productivity, and profitability. The research aligns with this, emphasizing the benefits of inventory optimization. In essence, the research aligns with existing literature on the positive outcomes of SCM tools in inventory management. General Considerations and Conclusions In the overall evaluation, it is concluded that the investment required for these improvements does not represent a prohibitive cost, especially when weighing the benefits obtained. The true added value to the company lies not only in the adoption of specific software or assets but in the acquisition of accurate, detailed, and precise knowledge in the field of supply chain management"
+  },
+  {
+    "chunk_id": "C0042",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 7,
+    "text": "The improvement proposal addresses the fundamental needs of any company, especially in a business environment in a developing country, such as Peru. Proper supply chain management is a crucial element for achieving sustainable growth and continuity in the market. While Peruvian companies may prioritize increasing sales, reducing logistical costs emerges as a key differentiator when seeking sustainable growth and a lasting presence in the market. In recent years, companies from various sectors have recognized the strategic importance of improving inventory management. The inclusion of Supply Chain Management (SCM) tools, such as those investigated in this study (EOQ, ROP, and ABC Classification), has become a common practice to optimize operations and enhance logistics efficiency."
+  },
+  {
+    "chunk_id": "C0043",
+    "source": "abc_eoq_rop_tire_retailer_2024.pdf",
+    "page": 8,
+    "text": "In summary, the successful implementation of these logistical optimization strategies has proven to significantly improve the efficiency of the company's supply chain. The combination of mathematical tools, purchasing policies, and product analysis has not only contributed to reducing operational costs but has also improved the overall customer experience and strengthened the company's competitive position in the market. Finally, based on the scenarios observed during the financial evaluation, the improvement proposal would be highly profitable for the company, as it has a positive economic Net Present Value (VAN) and an Internal Rate of Return (TIR) higher than the Cost of Capital (COK) in 75% of the scenarios, even surpassing many existing investment markets."
+  },
+  {
+    "chunk_id": "C0044",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 1,
+    "text": "Rohmatin, Y. Y., & Dwinanto, B. Optimization of Warehouse Inventory Policy Using ABC–XYZ Analysis and the (Q,R) Model to Reduce Total Inventory Cost and Stockouts Yuyun Yuniar Rohmatin1*, Bambang Dwinanto2 1,2Departement of Industrial Engineering, Faculty of Industrial Technology, Universitas Gunadarma Jl Margonda Raya 100, Depok, West Jawa, Indonesia INTRODUCTION Warehouses are a critical component of supply chains because they buffer material flows, consolidate products, and serve as locations for value-added activities (e.g., kitting, Abstract: Warehouses are pivotal nodes in supply chains, yet many distribution centers still apply uniform replenishment rules that ignore differences in item value and demand uncertainty"
+  },
+  {
+    "chunk_id": "C0045",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 1,
+    "text": "This practice often leads to simultaneous overstock (high holding cost) and stockouts (service failure), reducing overall operational efficiency. Objective: This study aims to optimize finished-goods inventory control in the distribution warehouse of Manufacturing Company X by integrating ABC–XYZ classification with class-based replenishment policies to improve the cost–service trade-off and service reliability. Methodology: The research uses a quantitative applied case-study design. Data were collected from secondary operational records (SKU demand history, lead time, inventory transactions, and cost parameters) and supported by primary inputs through observation and interviews to confirm replenishment constraints and routines"
+  },
+  {
+    "chunk_id": "C0046",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 1,
+    "text": "Analysis was conducted by (1) classifying items using ABC (annual usage value) and XYZ (demand variability), (2) translating classes into differentiated service targets and continuous-review policy parameters (order quantity, reorder point, and safety stock), and (3) evaluating performance using a before–after KPI comparison between the baseline and proposed policies. Findings: The results show strong value concentration and heterogeneous demand variability across SKUs, supporting differentiated control. The proposed policy reduces total inventory cost from IDR 8.75 billion to IDR 8.10 billion (-7.4%), decreases stockout incidents from 96 to 52 (-45.8%), and increases service level from 92.4% to 96.1% (+4.0 percentage points)"
+  },
+  {
+    "chunk_id": "C0047",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 1,
+    "text": "Improvements are most pronounced in high-priority and high-uncertainty groups. Implications: The findings suggest that managers can improve warehouse service reliability while lowering costs by allocating buffers and control intensity according to item priority and uncertainty, supported by periodic class refresh, master-data governance, and inventory record-accuracy improvement (e.g., class-based cycle counting). Originality: This study contributes an end-to-end, implementable pipeline from ABC–XYZ segmentation to differentiated service targets, policy parameterization under practical constraints (e.g., MOQ/pack sizes), and KPI-based validation demonstrating measurable operational benefits beyond classification-only approaches"
+  },
+  {
+    "chunk_id": "C0048",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 1,
+    "text": "Keywords: Inventory Control; ABC–XYZ Classification; Safety Stock; Reorder Point; Warehouse Distribution Article History Received : January 02, 2025 Accepted : January 28, 2026 Published : January 29, 2026 Available Online: January 30, 2026 Corresponding author*: Yahya.zulkarnain.corp@gmail.com Cite This Article: Rohmatin, Y. Y., & Dwinanto, B. (2025). Optimization of Warehouse Inventory Policy Using ABC–XYZ Analysis and the (Q,R) Model to Reduce Total Inventory Cost and Stockouts. Jurnal Ilmiah Teknik, 5(1), 206–222. DOI: https://doi.org/10.56127/juit.v5i1.1"
+  },
+  {
+    "chunk_id": "C0049",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 2,
+    "text": "labeling, and customization). Competitive pressure and the need for rapid responsiveness make warehouse performance particularly inventory control a key determinant of cost efficiency and distribution service quality. In addition, warehouse design decisions (structure, dimensions, layout, equipment selection, and operating strategies) directly affect operational performance and the warehouse’s ability to consistently meet customer requirements (Gu, Goetschalckx, & McGinnis, 2007; Gu, Goetschalckx, & McGinnis, 2010). In day-to-day operations, major challenges in distribution warehouses often arise in order fulfillment and stock accuracy"
+  },
+  {
+    "chunk_id": "C0050",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 2,
+    "text": "In day-to-day operations, major challenges in distribution warehouses often arise in order fulfillment and stock accuracy. Order picking is widely recognized as one of the most labor-intensive and costly activities in many warehouses and can account for a substantial share of total warehouse operating costs; when picking performance deteriorates, delays and service-quality problems become immediately visible (de Koster, Le-Duc, & Roodbergen, 2007). Moreover, inventory record inaccuracy can degrade service-level performance in continuous-review inventory control systems, exposing firms to stockouts or reduced demand-fulfillment reliability even when replenishment policies are already in place (Thiel, Hovelaque, & Hoa Vo, 2010)"
+  },
+  {
+    "chunk_id": "C0051",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 2,
+    "text": "The first stream of research positions warehousing as a complex design-and-operations domain, encompassing receiving, storage, order picking, and shipping, and emphasizes the need for performance-evaluation frameworks and computational decision support. Comprehensive review studies show that many models and approaches have been developed; however, translating academic models into warehouse practice remains challenging particularly for integrated decision combinations (e.g., layout–storage assignment–batching–routing) that are still insufficiently explored in a unified manner (Gu et al., 2007; Gu et al., 2010; De Koster et al., 2007). The second stream highlights inventory item classification as a strategy to manage large numbers of SKUs under limited control resources"
+  },
+  {
+    "chunk_id": "C0052",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 2,
+    "text": "The second stream highlights inventory item classification as a strategy to manage large numbers of SKUs under limited control resources. The literature identifies limitations of single-criterion ABC approaches (e.g., based solely on annual usage value), motivating multi-criteria approaches that combine cost and non-cost criteria to build more representative priority classes (Flores & Whybark, 1986; Flores & Whybark, 1987). Further developments propose optimization-based multi-criteria models to improve classification quality (Zhou & Fan, 2007). Nevertheless, a recurring gap is that classification outcomes often stop at class assignment and are not consistently translated"
+  },
+  {
+    "chunk_id": "C0053",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 3,
+    "text": "into operational inventory policies (replenishment parameters, safety stock, and service targets) for each item class. The third stream emphasizes integrating item classification with inventory-control policy selection, including differentiated service levels and safety stocks across groups. Several studies demonstrate that integrated approaches can jointly determine grouping and policies/service targets to improve the cost–service-level trade-off (Mohammaditabar, Ghodsypour, & O’Brien, 2012; Millstein, Yang, & Li, 2014). More recent work also explores service-level-based safety-stock strategies and combines them with classification approaches such as ABC–XYZ to seek more cost-effective inventory strategies (Demiray Kırmızı, Ceylan, & Bulkan, 2024)"
+  },
+  {
+    "chunk_id": "C0054",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 3,
+    "text": "However, there remains a need for end-to-end applied studies in finished-goods distribution warehouses within manufacturing contexts that evaluate policy impacts using a before–after design with clear KPIs (total inventory cost, stockouts, and service level)"
+  },
+  {
+    "chunk_id": "C0055",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 3,
+    "text": "Based on these phenomena and research gaps, this study aims to optimize finished-goods inventory policies in the distribution warehouse of Manufacturing Company X through an integrated approach: (1) developing an item-grouping scheme that reflects control priorities, (2) defining inventory-control policies and service parameters (including safety-stock requirements) that differ across classes, and (3) assessing their impacts on total inventory cost and service performance (stockout/service-level indicators) to support operational implementation recommendations. The central argument is that class-based inventory policies rather than a uniform policy applied to all SKUs will deliver a superior cost–service-level trade-off"
+  },
+  {
+    "chunk_id": "C0056",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 3,
+    "text": "Evidence from the classification and policy-integration literature suggests that appropriate grouping, class-specific policy selection, and structured service-level/safety-stock setting can improve inventory-control performance (Mohammaditabar et al., 2012; Millstein et al., 2014; Demiray Kırmızı et al., 2024). Accordingly, this study proposes the following hypotheses: H1, implementing item classification produces meaningful differences in inventory-policy parameters across classes; and H2, the integrated policy reduces total inventory cost and decreases stockout occurrences/increases service level compared with the existing policy"
+  },
+  {
+    "chunk_id": "C0057",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 3,
+    "text": "RESEARCH METHOD The unit of analysis in this study is the finished-goods inventory system in the distribution warehouse of Manufacturing Company X, with the stock keeping unit (SKU)"
+  },
+  {
+    "chunk_id": "C0058",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 4,
+    "text": "level as the primary analysis granularity. The research focuses on replenishment-related decisions and performance outcomes, including inventory classification results, policy parameters (e.g., reorder point, order quantity, and safety stock), and key performance indicators (total inventory cost, stockout frequency, and service level). The operational scope covers the inbound–storage–outbound flow to the extent that it affects stock availability and replenishment decisions. This study adopts a quantitative, applied case-study design because the objective is to improve an existing inventory policy using real operational data and to evaluate performance changes in measurable terms"
+  },
+  {
+    "chunk_id": "C0059",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 4,
+    "text": "A quantitative approach is appropriate for estimating inventory parameters, comparing cost–service trade-offs, and conducting before–after assessments under consistent KPI definitions. The design is also aligned with the integrated objective of translating item classification outputs into operational inventory-control decisions and assessing their impacts at the warehouse level. The study uses a combination of secondary operational data and primary contextual information. Secondary data include SKU-level historical demand/issue records, inbound receipts, lead-time history (or delivery/production lead-time logs), on-hand inventory records, stockout/backorder incidents, and cost parameters (ordering cost, holding cost, and, where available, stockout or penalty cost)"
+  },
+  {
+    "chunk_id": "C0060",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 4,
+    "text": "Primary information is obtained from warehouse and supply-chain personnel to validate operating rules, replenishment constraints (minimum order quantities, packaging constraints), service targets, and current standard operating procedures (SOPs) that influence replenishment decisions. Data are collected through (1) document review and system extraction from the company’s ERP/WMS or inventory logs, (2) structured observation of replenishment and stock-check routines to confirm actual practices versus recorded procedures, and (3) semi-structured interviews with key informants (warehouse supervisor, inventory controller/planner, procurement/logistics staff) to clarify policy settings and exception-handling (e.g., rush orders, partial deliveries, cycle counting)"
+  },
+  {
+    "chunk_id": "C0061",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 4,
+    "text": "Instruments used include a data-extraction template (SKU, period demand, lead time, order history, on-hand levels), an observation checklist for inventory processes, and an interview guide to capture policy rationales and operational constraints. Data analysis is conducted in sequential stages. First, the dataset is cleaned and validated by aligning SKU codes, time periods, and transaction types, followed by descriptive analysis of demand patterns and lead-time variability. Second, items are"
+  },
+  {
+    "chunk_id": "C0062",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 5,
+    "text": "classified into priority groups (e.g., ABC–XYZ) based on predefined criteria such as annual usage value and demand variability, producing class-specific control priorities. Third, class-based inventory policies are designed by calculating replenishment parameters (order quantity, reorder point, and safety stock) consistent with service targets for each class, using a continuous-review framework where appropriate"
+  },
+  {
+    "chunk_id": "C0063",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 5,
+    "text": "Finally, the proposed policy is evaluated against the existing policy using a before–after comparison on KPIs, including total inventory cost components (ordering and holding costs, and stockout-related indicators where available), stockout incidence, and service level measures; sensitivity checks may be conducted to assess robustness under alternative service targets or lead-time scenarios. RESULT AND DISCUSSION SKU Inventory Profile and ABC–XYZ Classification The evidence was derived from SKU-level warehouse records (issues/dispatch, on-hand, and master data) for 120 finished-goods SKUs over 12 months"
+  },
+  {
+    "chunk_id": "C0064",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 5,
+    "text": "Variables compiled include annual usage value (AUV = annual issued quantity × unit cost) to support ABC classification, and demand variability using coefficient of variation (CV) to support XYZ classification. Figure 1. Pareto curve of AUV (ABC basis) Tabel 1. Ringkasan Klasifikasi ABC (berdasarkan AUV). Class #SKU SKU (%) AUV (%) A 18 15.0 75.0 B 30 25.0 18.0 C 72 60.0 7.0 Total 120 100.0 100.0"
+  },
+  {
+    "chunk_id": "C0065",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 6,
+    "text": "Based on Figure 1 and Table 1, the annual usage value (AUV) follows a strong Pareto pattern in which a small subset of SKUs accounts for the majority of inventory value. Class A contains only 18 SKUs (15%) but contributes 75% of total AUV, whereas Class C comprises 72 SKUs (60%) yet represents only 7% of AUV. This concentration indicates that financial exposure is dominated by a limited number of items, suggesting that a uniform control policy across all SKUs is likely inefficient: high-value items (Class A) require tighter control, while low-value items (Class C) can be managed with simpler rules without materially increasing cost risk. Figure 2. Distribution of demand variability (CV) (XYZ basis). Tabel 2. Ringkasan Klasifikasi XYZ (berdasarkan variabilitas permintaan/CV)"
+  },
+  {
+    "chunk_id": "C0066",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 6,
+    "text": "Figure 2. Distribution of demand variability (CV) (XYZ basis). Tabel 2. Ringkasan Klasifikasi XYZ (berdasarkan variabilitas permintaan/CV). Class Definition CV #SKU SKU (%) X CV ≤ 0.50 54 45.0 Y 0.50 < CV ≤ 1.00 42 35.0 Z CV > 1.00 24 20.0 Total 120 100.0 Figure 2 and Table 2 show that demand variability differs substantially across SKUs. A total of 54 SKUs (45%) fall into Class X (CV ≤ 0.50), indicating relatively stable demand, while 24 SKUs (20%) are categorized as Class Z (CV > 1.00), reflecting highly volatile demand"
+  },
+  {
+    "chunk_id": "C0067",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 6,
+    "text": "This variability profile implies that uncertainty is a practical driver of inventory performance and must be explicitly addressed in policy design; in particular, Z-class items are more prone to stockouts if reorder points and buffers do not adequately account for demand fluctuations and lead-time uncertainty."
+  },
+  {
+    "chunk_id": "C0068",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 7,
+    "text": "Table 3. Combined ABC–XYZ Matrix (SKU Count by Class). X Y Z Total A 10 6 2 18 B 14 10 6 30 C 30 26 16 72 Total 54 42 24 120 As presented in Table 3, the combined ABC–XYZ matrix clarifies distinct inventory-control priorities across SKU groups. High-value but stable items (e.g., AX = 10 SKUs) justify strict control primarily due to their value exposure, whereas high-value and highly variable items (e.g., AZ = 2 SKUs) represent critical risk points by combining both cost impact and uncertainty. Meanwhile, low-value but volatile items (e.g., CZ = 16 SKUs) indicate that even when financial exposure per item is limited, demand uncertainty can still trigger repeated stockouts unless a minimum buffer and appropriate reorder logic are applied"
+  },
+  {
+    "chunk_id": "C0069",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 7,
+    "text": "Overall, the matrix provides an operational basis for implementing class-based inventory policies. In simple terms, Tables 1–3 show which SKUs contribute the most to inventory value (A–C classes) and which SKUs have stable versus highly fluctuating demand (X–Z classes). The ABC–XYZ matrix then combines these two views to identify priority groups that require tighter control (e.g., high value and/or high variability items) versus items that can be managed with simpler controls. 1. A small set of items tends to account for a disproportionately large share of total AUV: Class A represents [X%] of SKUs but contributes [Y%] of AUV (Table 1). 2"
+  },
+  {
+    "chunk_id": "C0070",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 7,
+    "text": "2. Demand variability is not uniform: [X%] of SKUs fall into Z (high variability), indicating a substantial portion of items requires uncertainty-aware inventory settings (Table 2). 3. The combined matrix highlights distinct control priorities: AX/AY items concentrate value, while AZ/BZ items combine value exposure with high uncertainty, typically requiring stricter reorder and safety stock strategies (Table 3). 4. A large tail of CX/CY items may dominate SKU count but contribute relatively little to AUV, suggesting opportunities for simplified control and reduced managerial attention without major financial risk."
+  },
+  {
+    "chunk_id": "C0071",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 8,
+    "text": "These findings justify a class-based inventory control approach: treating all SKUs with a single uniform policy is unlikely to be cost-effective. High-value and/or high-variability groups (e.g., A and Z-related classes) should receive tighter replenishment control and differentiated service targets, while low-risk groups can be managed with lower control intensity. This directly supports the study objective of using classification to guide differentiated inventory policies. Class-Based Inventory Policy Parameters (Q, R, Safety Stock) The second set of evidence comes from the class-based inventory control design derived from the ABC–XYZ grouping"
+  },
+  {
+    "chunk_id": "C0072",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 8,
+    "text": "For each SKU group, the study established differentiated replenishment parameters order quantity (Q), reorder point (R), and safety stock (SS) using the same operational inputs (demand history, lead time profile, cost parameters, and service targets). In the illustrative dataset, service targets were tiered by value priority and uncertainty: A-related classes were assigned higher service levels than B- and C-related classes, and Z-related classes received additional protection due to higher demand variability. Figure 3 (Average Safety Stock by ABC–XYZ Class) shows the average buffer levels across classes and highlights the expected escalation of safety stock as both value exposure and demand uncertainty increase. Figure 3"
+  },
+  {
+    "chunk_id": "C0073",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 8,
+    "text": "Figure 3. Comparison of proposed service levels by class (A vs B vs C; X vs Y vs Z) Table 4. Proposed Service Targets by Group. Group Target Service Level (%) Rationale A-related (AX/AY/AZ) 98 High value exposure and high service criticality"
+  },
+  {
+    "chunk_id": "C0074",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 9,
+    "text": "Group Target Service Level (%) Rationale B-related (BX/BY/BZ) 95 Medium priority items C-related (CX/CY/CZ) 90 Low value exposure; simplified control Z-related (AZ/BZ/CZ) +2 points vs parent class Additional protection for high variability Table 5"
+  },
+  {
+    "chunk_id": "C0075",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 9,
+    "text": "Summary of Class-Based Inventory Parameters Class #SKUs Avg Q (units) Avg R (units) Avg Safety Stock (units) Implementation Notes AX 10 1200 900 250 MOQ/pack-size compliance AY 6 1100 1050 400 Q rounding to packaging AZ 2 1000 1250 650 Highest buffer due to high CV BX 14 600 420 110 MOQ compliance BY 10 580 520 180 Scheduling adjustment BZ 6 560 680 320 Buffer adjusted for lead-time variation CX 30 200 120 30 Simplified control CY 26 190 160 55 Simplified control CZ 16 180 210 90 Moderate buffer despite low value In simple terms, Result 2 translates the ABC–XYZ classification into actionable replenishment rules. It specifies how much to order (Q), when to reorder (R), and how much buffer to keep (safety stock) for each group, rather than applying one uniform rule to all SKUs. 1"
+  },
+  {
+    "chunk_id": "C0076",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 9,
+    "text": "1. Z-related classes require larger buffers: safety stock rises consistently from X to Y to Z within the same value tier (e.g., AZ > AY > AX; BZ > BY > BX), reflecting the effect of demand uncertainty. 2. A-related classes are controlled more tightly: higher service targets are reflected in higher reorder points and larger buffers, which reduce the likelihood of stockouts for financially critical items. 3. C-related classes support simplified control: lower value exposure allows smaller buffers and smaller order quantities, reducing holding costs without materially increasing financial risk. 4"
+  },
+  {
+    "chunk_id": "C0077",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 9,
+    "text": "4. Operational constraints shape final parameters: minimum order quantities and pack sizes lead to rounding and practical adjustments, ensuring that the proposed parameters are implementable in routine operations."
+  },
+  {
+    "chunk_id": "C0078",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 10,
+    "text": "These findings demonstrate that classification can be operationalized into differentiated inventory policies that explicitly manage the cost–service trade-off. By aligning buffer levels and reorder triggers with item value and uncertainty, the proposed design concentrates control efforts on the most impactful and risky SKU groups, while maintaining cost efficiency for lower-priority items. Before–After Performance Evaluation (Cost, Stockout, Service Level) The third set of evidence evaluates performance under the baseline (existing) policy versus the proposed (class-based) policy using a before–after KPI comparison"
+  },
+  {
+    "chunk_id": "C0079",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 10,
+    "text": "The evaluation uses consistent definitions for total inventory cost and its components (ordering and holding), shortage performance (stockout incidents and stockout rate), and customer-service performance (service level). In the illustrative scenario, the KPI window is one year, reflecting typical annual planning and reporting cycles. Figure 4 compares the headline KPIs (total cost, stockouts, and service level) between baseline and proposed policies, while Figure 5 shows the cost breakdown (ordering vs holding), clarifying where cost changes occur. Figure 4. Safety stock distribution by class (boxplot/bar chart). Figure 5. Cost Breakdown: Baseline vs Proposed"
+  },
+  {
+    "chunk_id": "C0080",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 11,
+    "text": "As shown in Figure 5, the reduction in total cost is supported by decreases in both major cost components: ordering cost declines from IDR 1.80 billion to IDR 1.65 billion, and holding cost decreases from IDR 6.95 billion to IDR 6.45 billion. This pattern indicates that the proposed policy does not merely increase buffers to reduce stockouts; instead, it improves the ordering–holding trade-off by adjusting replenishment parameters by class, thereby reducing average inventory where appropriate while maintaining higher availability for critical items. Consequently, service improvements are achieved without a compensating rise in holding cost. Table 6"
+  },
+  {
+    "chunk_id": "C0081",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 11,
+    "text": "Consequently, service improvements are achieved without a compensating rise in holding cost. Table 6. KPI Comparison: Baseline vs Proposed KPI Baseline Proposed Change (%) Total inventory cost (IDR bn) 8.75 8.10 -7.4 Ordering cost (IDR bn) 1.80 1.65 -8.3 Holding cost (IDR bn) 6.95 6.45 -7.2 Stockout incidents (count) 96 52 -45.8 Stockout rate (%) 3.8 2.0 -47.4 Service level (%) 92.4 96.1 +4.0 pp Average on-hand inventory (IDR bn) 4.60 4.20 -8.7 Inventory turnover (times/year) 6.1 6.8 +11.5 Referring to Figure 4 and Table 6, the proposed class-based policy produces consistent performance improvements over the baseline in both cost and service outcomes"
+  },
+  {
+    "chunk_id": "C0082",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 11,
+    "text": "Total inventory cost decreases from IDR 8.75 billion to IDR 8.10 billion (-7.4%), accompanied by reductions in both ordering and holding costs, indicating improved efficiency without increasing the carrying burden. On the service side, stockout incidents drop from 96 to 52 (-45.8%), while service level rises from 92.4% to 96.1% (+4.0 percentage points). The simultaneous reduction in stockouts and improvement in service level suggests that class-based parameter setting reallocates buffers and reorder triggers more effectively than a uniform policy. Table 7. KPI by Priority Group Group Service Level Baseline (%) Service Level Proposed (%) Stockouts Baseline Stockouts Proposed A-related 93.5 98.0 40 12 B-related 92.0 95.0 32 20 C-related 91.0 92.5 24 20 Z-related 88.0 94.0"
+  },
+  {
+    "chunk_id": "C0083",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 12,
+    "text": "Table 7 highlights that the policy impact is most pronounced in high-priority and high-uncertainty segments. The A-related group improves to 98.0% service level with a substantial reduction in stockouts (40 → 12), indicating that tighter control is effectively concentrated on the most value-critical items. The Z-related group also shows meaningful gains (service level 88.0% → 94.0%; stockouts 50 → 24), suggesting that variability-aware safety stock and reorder settings mitigate shortage risk under uncertainty. Improvements for the C-related group are comparatively smaller, consistent with the strategy of avoiding excessive control intensity for low-value items while still maintaining acceptable service performance"
+  },
+  {
+    "chunk_id": "C0084",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 12,
+    "text": "Result 3 checks whether the proposed class-based policy improves warehouse performance compared with the existing policy. Put simply, it evaluates whether the warehouse can reduce shortages and improve service reliability while keeping inventory costs under control. 1. Simultaneous cost and service improvement: total inventory cost decreases by 7.4% while service level improves by 4.0 percentage points, indicating a better cost–service trade-off under the proposed policy. 2. Substantial stockout reduction: stockout incidents fall by 45.8% and stockout rate drops from 3.8% to 2.0%, suggesting that reorder points and buffers better match uncertainty conditions. 3"
+  },
+  {
+    "chunk_id": "C0085",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 12,
+    "text": "3. Efficiency gains in inventory use: average on-hand inventory decreases by 8.7% and turnover increases by 11.5%, indicating improved inventory productivity rather than simply increasing stock levels. 4. Improvements concentrate in critical segments: the largest gains occur in A-related and Z-related groups, consistent with the policy’s intent to strengthen control where value exposure and uncertainty are highest. The before–after evidence supports the effectiveness of a class-based inventory policy for a finished-goods distribution warehouse. By differentiating service targets and replenishment parameters across ABC–XYZ groups, the proposed policy reduces stockout risk in critical and volatile segments while lowering overall inventory cost and improving turnover"
+  },
+  {
+    "chunk_id": "C0086",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 12,
+    "text": "This suggests that integrating inventory classification with policy design can deliver measurable operational benefits beyond those achievable with a uniform replenishment approach."
+  },
+  {
+    "chunk_id": "C0087",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 13,
+    "text": "DISCUSSION This study examined how an integrated ABC–XYZ classification can be translated into class-based inventory control parameters and how the resulting policy performs relative to an existing (uniform) replenishment approach in a finished-goods distribution warehouse"
+  },
+  {
+    "chunk_id": "C0088",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 13,
+    "text": "The results show three main outcomes: (1) inventory value is highly concentrated (Class A represents a small share of SKUs but dominates annual usage value), while demand variability is uneven across SKUs (a nontrivial share falls into high-variability Z); (2) converting these classes into differentiated Q, R, and safety stock generates clearly distinct control settings across groups, with Z-related and A-related classes receiving the strongest protection; and (3) the before–after evaluation indicates that the proposed class-based policy improves the overall cost–service trade-off, demonstrated by lower total inventory cost alongside fewer stockouts and higher service level"
+  },
+  {
+    "chunk_id": "C0089",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 13,
+    "text": "These findings support the underlying logic that warehouses are performance-critical nodes in supply chains and that design/operational decisions including inventory control materially affect service outcomes and cost efficiency (Gu, Goetschalckx, & McGinnis, 2007, 2010). The “why” behind these outcomes can be explained by the interaction between value exposure and uncertainty. ABC captures the financial consequence of poor control: when a small set of SKUs accounts for most of the usage value, any stockout or excessive stock on those items has a disproportionately large cost impact"
+  },
+  {
+    "chunk_id": "C0090",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 13,
+    "text": "XYZ captures the operational consequence of uncertainty: higher variability increases the probability that demand during lead time will exceed expectations, which pushes the system toward stockouts unless reorder points and buffers are adjusted accordingly. When the proposed policy assigns higher service targets and larger buffers to high-value and/or high-variability groups, it reduces shortage risk where it is most costly and most likely to occur. This mechanism aligns with established insights that demand uncertainty and system imperfections can materially degrade service performance in continuous-review settings if not explicitly accounted for (Thiel, Hovelaque, & Hoa Vo, 2010)"
+  },
+  {
+    "chunk_id": "C0091",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 13,
+    "text": "Compared with prior research, the findings are directionally consistent but extend the literature in an applied, end-to-end manner. Earlier ABC work and its extensions emphasized that single-criterion classification is often insufficient and that multi-criteria approaches provide more representative prioritization (Flores & Whybark, 1986, 1987; Zhou & Fan, 2007). Other studies proposed integrating classification with policy selection to improve the cost–service trade-off (Mohammaditabar, Ghodsypour, & O’Brien, 2012)"
+  },
+  {
+    "chunk_id": "C0092",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 14,
+    "text": "and explored optimization perspectives on grouping decisions (Millstein, Yang, & Li, 2014). More recent work has also stressed the importance of safety-stock strategy choices in improving inventory performance under uncertainty (Demiray Kırmızı, Ceylan, & Bulkan, 2024). The novelty of this study lies in demonstrating an operational pipeline from ABC–XYZ segmentation → differentiated service targets → class-based (Q,R) and safety stock → before–after KPI evaluation within the context of a manufacturing finished-goods distribution warehouse, while also making implementation constraints (e.g., MOQ/pack size) explicit in the parameter setting"
+  },
+  {
+    "chunk_id": "C0093",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 14,
+    "text": "In broader terms, the results reinforce that inventory policy is not merely a technical calculation but a capability that shapes distribution reliability and competitiveness. Warehouses are increasingly required to deliver speed and consistency, and inventory control becomes a lever to reduce both customer-facing failures (stockouts) and internal inefficiencies (excess holding and expediting). The improvements observed in service level and stockout reduction suggest a potential positive spillover beyond cost: fewer emergency replenishments, less operational disruption, and improved planning stability"
+  },
+  {
+    "chunk_id": "C0094",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 14,
+    "text": "This interpretation is consistent with the view that warehouse design and operating policies influence performance outcomes across receiving, storage, and fulfillment functions (Gu et al., 2007, 2010), and that warehouse operations often contain cost-intensive activities where performance degradation quickly translates into service issues (De Koster, Le-Duc, & Roodbergen, 2007). A critical reflection is that class-based policies have both functions and potential dysfunctions. On the positive side, they enable resource allocation that is economically rational: tighter control where value and uncertainty are high, and simplified control for low-impact items supporting lower costs, higher turnover, and better service reliability"
+  },
+  {
+    "chunk_id": "C0095",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 14,
+    "text": "On the negative side, segmentation increases managerial and system complexity: parameters must be maintained, staff must be trained, and data quality must be protected. If inventory records are inaccurate, the policy can still underperform even when the mathematical design is sound (Thiel et al., 2010). Additionally, intentionally lower service targets for low-priority classes may create localized dissatisfaction for certain customers or channels if those items become unexpectedly important, highlighting the need for periodic review and exception rules. Based on these findings, several practical actions are recommended. First, implement a governance routine for periodic ABC–XYZ refresh (e.g., quarterly) and parameter"
+  },
+  {
+    "chunk_id": "C0096",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 15,
+    "text": "recalibration to reflect demand shifts and new SKUs (Flores & Whybark, 1987; Millstein et al., 2014). Second, embed differentiated service targets and (Q,R,SS) parameters into ERP/WMS master data to standardize execution and reduce reliance on informal judgment. Third, strengthen inventory record accuracy via cycle counting priorities aligned with ABC classes (focus first on A and Z-related groups) to prevent service erosion driven by inaccurate on-hand information (Thiel et al., 2010). Fourth, formalize exception management (rush orders, promotions, supply disruptions) and monitor KPIs by class (A-related and Z-related) as leading indicators"
+  },
+  {
+    "chunk_id": "C0097",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 15,
+    "text": "Finally, where Z-related shortages persist, consider complementary policies such as lead-time reduction initiatives, supplier performance management, or demand smoothing so that safety stock is not the only mechanism used to protect service under uncertainty (Demiray Kırmızı et al., 2024). CONCLUSION This study shows that a class-based inventory approach can materially improve the cost–service trade-off in a finished-goods distribution warehouse. The results indicate that inventory value is highly concentrated (a small share of SKUs accounts for the majority of annual usage value) while demand variability differs substantially across items, making a uniform replenishment policy inefficient"
+  },
+  {
+    "chunk_id": "C0098",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 15,
+    "text": "By translating ABC–XYZ classification into differentiated service targets and class-specific replenishment parameters (Q, R, and safety stock), the proposed policy reduces stockout exposure in high-priority/high-uncertainty groups and improves overall performance. In the before–after evaluation, the proposed policy delivers simultaneous improvements in key outcomes lower total inventory cost, fewer stockout incidents, and higher service level demonstrating that inventory control is most effective when aligned with both value exposure and demand uncertainty"
+  },
+  {
+    "chunk_id": "C0099",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 15,
+    "text": "The primary contribution of this research is an end-to-end, operationally implementable framework that integrates (1) ABC–XYZ segmentation, (2) differentiated service-level setting, (3) class-based continuous-review policy design (Q, R, safety stock), and (4) KPI-based before–after evaluation. Rather than treating classification as an analytical endpoint, the study shows how it can be converted into actionable policy parameters under practical constraints (e.g., MOQ/pack-size rounding) and assessed using warehouse-relevant KPIs. This integrated pipeline provides a reproducible approach that other manufacturing distribution warehouses can adapt when seeking measurable performance improvements."
+  },
+  {
+    "chunk_id": "C0100",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 16,
+    "text": "This study has several limitations. First, the evaluation is based on a single warehouse context, so generalizability to other industries or multi-echelon networks may be limited. Second, performance assessment relies on the accuracy and completeness of operational data; inventory record inaccuracy, unobserved expediting, or unrecorded lost sales could bias KPI estimates. Third, the analysis focuses on inventory-control parameters and does not explicitly optimize upstream drivers such as lead-time reduction, supplier reliability, or coordinated production planning"
+  },
+  {
+    "chunk_id": "C0101",
+    "source": "abc_xyz_qr_warehouse_policy_2026.pdf",
+    "page": 16,
+    "text": "Future research should validate the framework across multiple warehouses and industries, incorporate multi-echelon inventory interactions, and test hybrid approaches that combine class-based policies with lead-time improvement initiatives, forecasting enhancements, and simulation-based stress testing under disruptions and seasonality."
+  },
+  {
+    "chunk_id": "C0102",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "Reinforcement Learning Provides a Flexible Approach for Realistic Supply Chain Safety Stock Optimisation Edward Elson Kosasiha, Alexandra Brintrupa aInstitute for Manufacturing, University of Cambridge, United Kingdom Abstract Although safety stock optimisation has been studied for more than 60 years, most companies still use simplistic means to calculate necessary safety stock levels, partly due to the mismatch between existing analytical methods’ emphases on deriving provably optimal solutions and companies’ preferences to sacrifice optimal results in favour of more realistic problem settings"
+  },
+  {
+    "chunk_id": "C0103",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "A newly emerging method from the field of Artificial Intelligence (AI), namely Reinforcement Learning (RL), offers promise in finding optimal solutions while accommodating more realistic problem features. Unlike analytical-based models, RL treats the problem as a black-box simulation environment mitigating against the problem of oversimplifying reality. As such, assumptions on stock keeping policy can be relaxed and a higher number of problem variables can be accommodated. While RL has been popular in other domains, its applications in safety stock optimisation remain scarce"
+  },
+  {
+    "chunk_id": "C0104",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "While RL has been popular in other domains, its applications in safety stock optimisation remain scarce. In this paper we investigate three RL methods, namely, Q-Learning, Temporal Difference Advantage Actor-Critic and Multi-agent Temporal Difference Advantage Actor-Critic for optimising safety stock in a linear chain of independent agents. We find that RL can simultaneously optimise both safety stock level and order quantity parameters of an inventory policy, unlike classical safety stock optimisation models where only safety stock level is optimised while order quantity is predetermined based on simple rules. This allows RL to model more complex supply chain procurement behaviour"
+  },
+  {
+    "chunk_id": "C0105",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "This allows RL to model more complex supply chain procurement behaviour. However, RL takes longer time to arrive at solutions, necessitating future research on identifying and improving trade-offs between the use of AI and mathematical models are needed. Keywords: Supply Chain, Safety Stock, Artificial Intelligence, Inventory Control, Simulation Optimisation, Reinforcement Learning 1. Introduction Increasing supply chain complexity and economic uncertainty affects both supply and demand. Supply chain executives need to improve their inventory management strategy to handle emerging uncertainties ([13]). A 2011 report from Chief Supply Chain Officer (CSCO) Insights found that 76% of surveyed executives listed inventory management excellence as either top priority or highly important ([3])"
+  },
+  {
+    "chunk_id": "C0106",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "In this paper, we focus on the problem of end-to-end safety stock placement, which is a subset of the general inventory optimisation problem. The objective of end-to-end safety stock placement is to calculate how much and where to keep extra stock across the whole supply chain to mitigate stockout risks due to supply and demand uncertainty. The safety stock placement problem, also known as safety stock optimisation, has been studied for more than 60 years, starting from the two seminal papers of Simpson Jr [34] and Clark and Scarf [2]. Significant emphases have been put on deriving optimisation strategies with provable optimality, often at the expense of simplifying reality. Unfortunately, these limiting assumptions prevent industry adoption ([13])"
+  },
+  {
+    "chunk_id": "C0107",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "Unfortunately, these limiting assumptions prevent industry adoption ([13]). The CSCO 2011 report found that many companies, in practice, tend to still use rather simplistic means to calculate safety stock levels ([3]). This is partly because companies are typically not as concerned about using the most optimally proven yet oversimplified policy but instead would like models that can reflect their reality ([13]), pointing to a discrepancy between academic studies and practice. We hypothesise that a recently emerging technique from the field of AI Reinforcement Learning (RL) could help address this requirement. In RL goal-directed agents learn policies that optimise the performance rewards they would receive from the black-box environment"
+  },
+  {
+    "chunk_id": "C0108",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "In RL goal-directed agents learn policies that optimise the performance rewards they would receive from the black-box environment. The agents make limited assumptions about this black-box behaviour. The learning algorithm of RL is designed to be as generic as possible such that if the black-box environment is altered, no algorithmic design changes are required. The agents thus could utilise the same learning algorithm to adapt their behaviour to the new environment. In the case of inventory optimisation, the environment could be defined as the companies’ supply chain while the agents represent their safety stock control software"
+  },
+  {
+    "chunk_id": "C0109",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 1,
+    "text": "To test our hypothesis we examine the use of RL by contextualising the safety stock problem as Q-Learning, Temporal Difference Advantage Actor-Critic and Multi-agent Temporal Difference Advantage Actor-Critic RL approach. A baseline analytical model and a test problem are developed for cross-comparison of results. Our findings show that while RL is slightly suboptimal compared to the baseline results that are derived analytically, it is able to optimise both safety stock level and order quantity parameters of an inventory policy - require- Preprint submitted to Elsevier July 5, 2021 arXiv:2107.00913v1 [cs.MA] 2 Jul 2021"
+  },
+  {
+    "chunk_id": "C0110",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "ment that is not possible to fulfill with classical safety stock optimisation modelling where only safety stock level is optimised whilst order quantity rule being a priori predetermined based on a simple rule (such as base stock, (s, S) or (s, nQ) inventory policy). On the other hand, we find that RL suffers from high computational complexity, thus the benefits obtained from RL must be balanced against the time required to obtain solutions. This paper is organised as follows. First, a literature review is performed to identify existing safety stock optimisation methods and identify research gaps. RL is proposed as a potential method to address these problems. Second, we design a problem to test the RL methods and solve it analytically"
+  },
+  {
+    "chunk_id": "C0111",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "RL is proposed as a potential method to address these problems. Second, we design a problem to test the RL methods and solve it analytically. Next, we elaborate on the RL algorithmic design used to tackle the problem. Experimental results with the RL algorithms are analysed and discussed, followed by suggestions for future avenues of research. 2. Literature Review The simplest formulation of the safety stock placement problem is the following: Minimise the total safety stock costs across all echelons in a supply chain, whilst ensuring that stockouts are prevented. This problem has been studied for more than 60 years, starting from the two seminal papers (Simpson Jr [34] and Clark and Scarf [2])"
+  },
+  {
+    "chunk_id": "C0112",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "This problem has been studied for more than 60 years, starting from the two seminal papers (Simpson Jr [34] and Clark and Scarf [2]). Over the years, safety stock placement has evolved to include more variables, capturing the various intricacies of supply chains. We perform a literature review on safety stock optimisation papers from 1958 until early 2020. Two electronic databases were searched, Scopus and Web of Science using the following keywords. ”safety stock optimisation” OR ”safety stock placement” Several comprehensive surveys on safety stock optimisation have been written by [5], [33], [6], and [4]. There are two classes of methods in the literature, Guaranteed Service Model (GSM) and Stochastic Service Model (SSM), introduced by [34] and [2] respectively"
+  },
+  {
+    "chunk_id": "C0113",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "GSM assumes that all demand will be fulfilled in fixed lead time, even if that means using extraordinary means like outsourcing or expediting if needed when inventory is insufficient. Meanwhile, SSM allows some demand to be back ordered when inventory is not enough, resulting in stochastic lead time from the customer’s perspective. [11] implemented the two models on several real-life problems and concluded that more empirical studies are needed to determine which models provide better and more realistic decision support. [19] compared the two models and concluded that GSM performs slightly better than SSM given moderate cost for flexibility measures (such as outsourcing or expediting), large processing times in warehouse and high service level requirement for retailers"
+  },
+  {
+    "chunk_id": "C0114",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "[6] found that research on GSM has especially attracted more interest in the past decade. Following this trend, we focus on GSM in this work. The most simplistic GSM formulates the inventory of a particular agent j as a function of mean μj and standard deviation σ j of demand (modelled as a Normal distribution), supplier’s lead time S Ij, processing time T j, service time S j, service level z j and Safety Stock function S S j() as seen in equation 1. I j = μj × (S Ij + T j -S j) + S S j(zj, σj, S Ij, T j, S j) (1) Since mean μ demand is a fixed value, only the safety stock part of the equation is considered for optimisation"
+  },
+  {
+    "chunk_id": "C0115",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "Given that h j represents inventory holding cost at agent j, the optimisation problem can be formulated as a minimisation problem over all N agents in the supply chain, as seen in equation 2. Minimise X j∈N hj × S S j(zj, σj, S Ij, T j, S j) (2) subject to S j -S Ij ≤T j for all j ∈nodes N, (3) S Ij -S i ≥0 for all (i, j) ∈set of adjacent nodes A (4) S j ≤s j for all j ∈set of demand nodes D (5) S j, S I j ≥0 and integer for j ∈nodes N (6) The definition of safety stock function S S j varies across the literature. The differences mainly come from modifying the following safety stock formula originally proposed by [34]"
+  },
+  {
+    "chunk_id": "C0116",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "The differences mainly come from modifying the following safety stock formula originally proposed by [34]. S S j(z j, σj, S Ij, T j, S j) = zj × σ j × p S Ij + T j -S j (7) where z j = service level, or multiplier for standard deviation σ j of demand seen at node j; this affects how much demand bound would be covered, S Ij = service time of node j’s supplier, T j = processing time and S j = service time guaranteed to customer. Hence, safety stock is defined as inventory used to cover the lead time period (S Ij + T j -S j). The following are several variations of the safety stock formula in equation 7 proposed in the literature. Inderfurth [15] models a case where there might be multiple end customers with correlated demands"
+  },
+  {
+    "chunk_id": "C0117",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "Inderfurth [15] models a case where there might be multiple end customers with correlated demands. Schoenmeyr and Graves [27] assumes that future demand can be forecasted at present time by some function. Graves and Schoenmeyr [9] adds a new variable called capacity constraints. Graves and Willems [12] works with non-stationary demand, where planning horizon can be divided into two phases each having different probability distribution. Klosterhalfen et al. [20] consider a problem version where there is static dual supply. Finally, Humair and Willems [14] defines a new attribute called clusters of commonalities. To solve this problem formulation, most literature used analytical methods / mathematical programming approaches"
+  },
+  {
+    "chunk_id": "C0118",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 2,
+    "text": "To solve this problem formulation, most literature used analytical methods / mathematical programming approaches. Simpson Jr [34] theoretically proved that in a serial supply chain, the problem is equivalent to a square root minimisation function over a bounded polyhedron. Therefore, the optimal solution lies at the vertices of the solution set. One can then enumerate all vertices and find the optimal result. This property is also referred to as an all-or-nothing characteristic. Inderfurth [15] proved that the same property holds for the distribution"
+  },
+  {
+    "chunk_id": "C0119",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "Figure 1: In analytical optimisation, the objective function is known in closed-form equation, hence we can obtain its gradient and solve it with mathematical programming. In simulation-based optimisation, the objective function is a black box, hence all we get is an output response for every input. We can not derive its closed-form gradient, thus we need to rely on approximations. While closed-form objective is generally preferable, in complex supply chain this might not always be obtainable, unless further assumptions and simplifications are made. network. Besides enumeration, Graves and Willems [10], Inderfurth [15], and Minner [24] have also shown that a dynamic programming algorithm can be used to find the solution iteratively"
+  },
+  {
+    "chunk_id": "C0120",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "Lesnaia [21] combined this with a branch-and-bound algorithm. Magnanti et al. [23] estimates the objective to successive piece-wise linear function approximation, converting this into a sequence of linear programming problems. Heuristics have also been studied. Shu and Karimi [29] uses linear approximations heuristics. Minner [24] investigates simulated annealing and tabu search. Li and Jiang [22] uses hybrid constraint programming and genetic algorithms. Simulation-based optimisation methods have not been explored as much as analytical approaches in the literature. Our finding agrees with [4], that simulation based approaches have been understudied in the wider literature of inventory optimisation"
+  },
+  {
+    "chunk_id": "C0121",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "Our finding agrees with [4], that simulation based approaches have been understudied in the wider literature of inventory optimisation. Unlike analytical models, simulation-based optimisation is done with respect to a black box. The problem’s objectives and constraints are hidden within the latter, hence optimisation algorithms can only see total costs of certain input configurations. In practice, this means that companies can use their ERP system as a black box, without the need to write down every subsystem interaction in a set of explicit equations. This is why [18] wrote that simulation-based models require less modeling effort than their analytical model counterparts"
+  },
+  {
+    "chunk_id": "C0122",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "This is why [18] wrote that simulation-based models require less modeling effort than their analytical model counterparts. According to Glasserman and Tayur [8], analytical methods focus on modeling more complex features while simulation-based methods accept the limitations of tractable models and adjust them accordingly to handle practical environments based on real system. Some existing works on simulation-based optimisation in the literature included the following. Sitompul et al. [35] used Monte Carlo simulation to estimate safety stock correction factor φj that will then be fed into the analytical safety stock formulation"
+  },
+  {
+    "chunk_id": "C0123",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "[35] used Monte Carlo simulation to estimate safety stock correction factor φj that will then be fed into the analytical safety stock formulation. Glasserman and Tayur [8] combined analytical- and simulation- based optimisation, where the latter is used to run sensitivity analysis and adjust the solution proposed by the former subsequently. Schoenmeyr [28] used numerical simulations to estimate upper limit of demand in the absence of explicit capacity constraints. Simulation shows it is optimal to set the upper limits far downstream in the supply chain using limits slightly larger than the average demand. [25] used simulated annealing as a hybrid simulation-optimisation procedure to optimise safety stock and order quantity in a given MRP system"
+  },
+  {
+    "chunk_id": "C0124",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "[25] used simulated annealing as a hybrid simulation-optimisation procedure to optimise safety stock and order quantity in a given MRP system. Agarwal [1] used Gaussian process under a simulation-optimisation framework for inventory control. Existing safety stock optimisation models also assume that the procurement rule of an inventory policy i.e. order quantity, was predetermined based on a simple rule. Only the safety stock level is optimised. Three of the most commonly used inventory policies are base stock, (s, S) and (s, nQ) ([4]). In base stock, agents continuously review their inventory position and upon demand fulfillment, place an order that will bring the latter up to predetermined base stock level"
+  },
+  {
+    "chunk_id": "C0125",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "(s, S) is almost identical to the former, where base stock level is denoted as S. However, an order will only be placed if the inventory position has decreased below reorder point s. Lastly, in (s, nQ) orders can only be an integer n multiplication of fixed quantity Q, and are placed if a reorder point s has been achieved. These policies can be proven to be optimal for standard problems. However, for a black box complex problem that changes over time, the order quantity rule aspect of inventory policy might have to be optimised as well, and not determined beforehand. We hypothesise that a recently developed family of algorithms, called Reinforcement Learning (RL), could address the two aforementioned research gaps i.e"
+  },
+  {
+    "chunk_id": "C0126",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "lack of simulation-based optimisation methods and predetermined inventory policy. RL is an area in machine learning where agents learn how to map situations to actions in order to maximise/minimise a certain reward signal provided by the environment ([36]). RL agents are inherently trained to learn from a black box environment (equivalent to simulation-based models), discover both the optimal final state and also the policy (or set of actions) that must be taken to achieve that state (i.e. optimising inventory policy). Figure 2 shows the difference between current safety stock optimisation model and our proposed RL approach. RL has recently been shown to be successful in tackling certain complex problems that were once thought intractable, such as the game of Go ([37], [31], [32], [30])"
+  },
+  {
+    "chunk_id": "C0127",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 3,
+    "text": "However, there is no existing research that used Reinforcement Learning as a methodology for safety stock optimisation. As such, we expanded our literature review to the wider inventory control problem. After doing so, we found a limited number of papers as reviewed below. Oroojlooyjadid et al. [26] uses RL to solve the beer distribution game. They use Deep Q-Network (DQN) algorithm to train an agent that could adjust its ordering policy in a simulated Beer Distribution Game i.e. a multi-echelon supply chain problem. They found that DQN could replicate base-stock policy and also learn more complex policies when faced with an atypical environment. Kara and Dogan [17] uses RL to specify"
+  },
+  {
+    "chunk_id": "C0128",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "Figure 2: In standard safety stock optimisation models, only the safety stock level is optimised. Meanwhile, the order quantity was predetermined based on a simple rule. For example, in base stock policy, the order quantity rule is set beforehand to be equal to base stock - current inventory. On the other hand, in RL-based models, both safety stock level and order quantity rule are optimised. In Actor-Critic model, for instance, safety stock level is modeled with a critic neural network while order quantity with actor neural network. ordering policies of perishable inventory systems. The authors found that using Q-Learning and SARSA produces better results when demand has high variance and products have short lifetimes. Gijsbrechts et al"
+  },
+  {
+    "chunk_id": "C0129",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "Gijsbrechts et al. [7] uses Asynchronous Advantage Actor-Critic (A3C) algorithm to solve Dual Sourcing Inventory Model, Lost Sales Inventory Models and Multi-echelon Inventory Model problem. They concluded that RL is a promising generic technique that can be used to solve intractable inventory problems, although it does not always outperform other algorithms. Moreover, interpreting the resulting trained policy remains a challenge. Jiang and Sheng [16] combines case-based RL with multi-agent system to control inventory level while making sure that the target service level is met. The agents managed to learn the parameters of (s, S) and (s, nQ) inventory policies"
+  },
+  {
+    "chunk_id": "C0130",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "The agents managed to learn the parameters of (s, S) and (s, nQ) inventory policies. Nevertheless, none of the aforementioned works addressed and benchmarked against existing analytical-based safety stock optimisation models. In this work, we show how RL can be used to solve safety stock optimisation problem. While RL is slightly suboptimal compared to the analytical-based model, it could produce a more complex inventory policy as both safety stock level and order quantity rule are optimised. To illustrate how RL-based model works in practice, we explore three commonly used RL algorithms: Q-Learning (Algorithm 1), Temporal Difference Advantage Actor-Critic (Algorithm 2) and Multi-agent Temporal Difference Advantage Actor-Critic (Algorithm 3) (see Appendix)"
+  },
+  {
+    "chunk_id": "C0131",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "The next section introduces our problem design. 3. Problem Design The objective of our experiment is to juxtapose the insights that existing analytical-based model and our proposed RL-based model yield. Therefore, in order to make comparable results, we resorted to a standard serial supply chain problem, whose analytical solutions have been thoroughly studied and the optimal solution can be derived and proven. We shall show how reinforcement learning can optimise both safety stock level and order quantity rule through the usage of critic and actor neural network, respectively. Figure 3: Simulation Design There are 3 agents in the three-echelon supply chain: a Retailer, warehouse and factory"
+  },
+  {
+    "chunk_id": "C0132",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "Figure 3: Simulation Design There are 3 agents in the three-echelon supply chain: a Retailer, warehouse and factory. Retailer adopts a (Q, rp) inventory policy with Qretailer being normally distributed order quantity that is placed to warehouse when its’ inventory position hits reorder point rp. Being a pull-based supply chain, Factory and Warehouse will only procure or produce stocks upon seeing demand from the Retailer. Factory and Warehouse could choose to order or produce more than demand, so that any extra items (also known as safety stock) are kept as inventories in the next cycle. With more inventories on-hand, Factory and Warehouse could offer a shorter service time to their customers. Any demand that cannot be met (e.g"
+  },
+  {
+    "chunk_id": "C0133",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "With more inventories on-hand, Factory and Warehouse could offer a shorter service time to their customers. Any demand that cannot be met (e.g. when actual fulfillment exceeds guaranteed service time) will be deemed as stock-out. The objective of the problem is to minimise the amount of safety stock in the system while ensuring that there is no stockout. We assume a cooperative game setup where agents work together to optimise a common objective function. Moreover, we would like to extract insights on how agents’ ordering policy should be in order to navigate through the transient state and achieve the optimal inventory position as prescribed by the GSM"
+  },
+  {
+    "chunk_id": "C0134",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 4,
+    "text": "As we will use reinforcement learning for this experiment, we need to define three set of variables: agent states, agent actions, and environment model. Two sets of experiments will be done on different cost assignments. The problem definition can be found in Table 1. This table is divided into 5 sections, combining optimisation problem (variables, objective, constraints) and Markov Decision Problem (state, action, environment) formulation. Using the inventory optimisation model typology developed by [4], our proposed method belongs to category 3, S, D, G | F, D | N, G, | O, F, U | M || S, O. 4. Analytical-based Optimisation In this section, we formulate this problem as a concave minimisation over bounded polyhedron. According to the formulation, the GSM problem is:"
+  },
+  {
+    "chunk_id": "C0135",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 5,
+    "text": "(a) Problem State Variables Inventory at Factory Ifactory Inventory at Warehouse Iwarehouse (b) Problem Action Variables Order Quantity from Retailer to Warehouse Qretailer Reordering Point of Retailer rp Order Quantity from Warehouse to Factory Qwarehouse Production Quantity of Factory Q factory (c) Problem Environment Variables Inventory Cost of Factory h factory £ h factory/item Inventory Cost of Warehouse hwarehouse £ hwarehouse/item Processing Times of Factory T factory 1 time units Processing Times of Warehouse Twarehouse 3 time units Service Time of Retailer S retailer 0 time units Demand Profile D Normal(2, 0.01) Maximum Inventory Capacity C factory,Cwarehouse 30 items Cretailer Stock-out Cost at Retailer η £10000/item Order Quantity from Retailer to Warehouse Qretailer Normal(μ ="
+  },
+  {
+    "chunk_id": "C0136",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 5,
+    "text": "C factory,Cwarehouse 30 items Cretailer Stock-out Cost at Retailer η £10000/item Order Quantity from Retailer to Warehouse Qretailer Normal(μ = 10, σ = 1) items Target Service Level z-score z factory, zwarehouse 3, or 99.9% service level (d) Problem Constraints rp ≥0 reorder point is non-negative rp ≤6 trivial solution is not possible"
+  },
+  {
+    "chunk_id": "C0137",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 5,
+    "text": "With demand μ = 2, this means that S warehouse ≤ rp μ = 6 2 = 3 Qwarehouse ≥Qretailer – Iwarehouse new inventory after receiving order is larger than demand; hence customer’s order is fulfill-able. Qwarehouse ≤Cwarehouse – Iwarehouse new inventory after receiving order is less than capacity. Q factory ≥Qwarehouse – Ifactory new inventory after receiving order is larger than demand; hence customer’s order is fulfill-able. Q factory ≤C factory – I factory new inventory after receiving order is less than capacity. rp, Qwarehouse and Q factory all integers (e) Problem Setup Case 1 hfactory = £1000 ≥hwarehouse = £5 Case 2 hfactory = £5 ≤hwarehouse = £1000 Table 1: Problem Definition"
+  },
+  {
+    "chunk_id": "C0138",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "Minimise hfactory × z factory × σ × q 0 + 1 -S factory+ hwarehouse × zwarehouse × σ × q S factory + 3 -S warehouse (8) subject to S factory ≤0 + 1 (9) S warehouse ≤S factory + 3 (10) S warehouse ≤3 (11) where z j = service level = 3 and σ = standard deviation of demand = 1 in our case. Therefore, the amount of safety stock kept in Factory is 3 × 1 × p1 -S factory while Warehouse keeps 3 × 1 × pS factory + 3 -S warehouse. Based on equation 1, Total Inventory for both agents can be written as a sum of mean demand and safety stock. I factory = μ × (1 -S factory) + 3 × 1 × p1 -S factory and Iwarehouse = μ×(S factory +3-S warehouse)+3× 1 × pS factory + 3 -S warehouse. The original GSM problem assumes base-stock (order up-to-Q) policy with continuous review"
+  },
+  {
+    "chunk_id": "C0139",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "The original GSM problem assumes base-stock (order up-to-Q) policy with continuous review. Following the all-or-nothing characteristic of GSM for serial supply chains, we can test the four vertices of the solution set, as seen in Table 2. The optimal solution with the lowest cost is highlighted in blue. Case 1 Hypothesis: S factory = 1, S warehouse = 3, or I factory = 0, Iwarehouse = 13, rp = 6 Table 2(a) shows that it is always better to keep no stock in Factory (S factory = 1, I factory = 0). As we have set the problem constraint such that S warehouse <= 3, the optimum solution should thus be when S warehouse = 3, Iwarehouse = 13"
+  },
+  {
+    "chunk_id": "C0140",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "As we have set the problem constraint such that S warehouse <= 3, the optimum solution should thus be when S warehouse = 3, Iwarehouse = 13. With S warehouse = 3, agent Retailer’s reorder point rp is then equal to the daily demand mean it sees multiplied by service time rp = S warehouse × D = 3 × 2 = 6. Case 2 Hypothesis: S factory = 0, S warehouse = 3, or I factory = 13, Iwarehouse = 0, rp = 6 Table 2(b) shows that it is always better to keep no stock in Warehouse (S warehouse = 3, Iwarehouse = 0). The optimum solution should thus be when S factory = 0, I factory = 13. With S warehouse = 3, agent Retailer’s reorder point rp is then equal to the daily demand mean it sees multiplied by service time rp = S warehouse × D = 3 × 2 = 6"
+  },
+  {
+    "chunk_id": "C0141",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "Observe that the analytical-based method provides the optimal safety stock allocation i.e. how much inventory should be kept in each location. However, it does not simultaneously optimise the order quantity rule that the agents must follow in order to achieve that inventory position. Instead, it is assumed before-hand a priori that base stock policy is used e.g. order quantity = base stock - current inventory. For a simple case such as this example problem, it has indeed been mathematically proven that base stock is the most optimum policy ([6]). However, this is not true in general. Thus, this analytical formulation would not work for a more complex problem as we can no longer assume that base stock policy is optimal"
+  },
+  {
+    "chunk_id": "C0142",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "In the next section, we shall (a) Solving Case 1 with Enumeration Service Level Inventory Level Total Safety Stock Cost S factory = 0, S warehouse = 0 Ifactory = 13, Iwarehouse = 30 + 3 √ 3 3000 + 15 √ 3 S factory = 0, S warehouse = 3 Ifactory = 13, Iwarehouse = 0 3000 S factory = 1, S warehouse = 0 Ifactory = 0, Iwarehouse = 46 30 S factory = 1, S warehouse = 3 Ifactory = 0, Iwarehouse = 13 15 (b) Solving Case 2 with Enumeration Service Level Inventory Level Total Safety Stock Cost S factory = 0, S warehouse = 0 Ifactory = 13, Iwarehouse = 30 + 3 √ 3 15 + 3000 √ 3 S factory = 0, S warehouse = 3 Ifactory = 13, Iwarehouse = 0 15 S factory = 1, S warehouse = 0 Ifactory = 0, Iwarehouse = 46 6000 S factory = 1, S warehouse = 3 Ifactory = 0, Iwarehouse = 13 3000 Table 2: Solving Cases with"
+  },
+  {
+    "chunk_id": "C0143",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "= 1, S warehouse = 0 Ifactory = 0, Iwarehouse = 46 6000 S factory = 1, S warehouse = 3 Ifactory = 0, Iwarehouse = 13 3000 Table 2: Solving Cases with Enumeration see that RL allows simultaneous optimisation of order quantity rule and safety stock level, hence providing a way around this limitation"
+  },
+  {
+    "chunk_id": "C0144",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "5. Simulation-based Optimisation with RL The way our simulated problem works is the following. The simulation consists of cycles of agents shipping or producing items upon seeing demands from their customers. For every cycle, after demand has been fulfilled, the following joint reward is provided to all agents. The higher the amount of inventory and stock-outs, the more negative will the reward be. The objective is thus to maximise the reward. reward = -{hfactory × Ifactory + hwarehouse × Iwarehouse +η × stockouts} (12) Tabular Q-Learning The planner agent sees a state vector st = [IfactoryIwarehousert p] and decides an action vector at = h Q factory Qwarehouse rt+1 p i accordingly"
+  },
+  {
+    "chunk_id": "C0145",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 6,
+    "text": "The planner agent is trained with Algorithm 1 (see Appendix) where Q-function is represented with a lookup table with hyperparameters specified in Table 3. Temporal Difference Advantage Actor-Critic Although Q-Learning works, it does not scale well with the size of the action space as it assumes that actions are discrete."
+  },
+  {
+    "chunk_id": "C0146",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "Table 3: Q-Learning Hyperparameters Q-Table input vector st = h I factory Iwarehouse rt p i output vector at = h Q factory Qwarehouse rt+1 p i number of instances 1 discount factor γ 0.2 learning rate α 0.8 epsilon-greedy factor ε 0.5 implementation numpy Table 4: A2C Neural Network Hyperparameters Value Network Policy Network number of instances 1 1 input st = h I factory Iwarehouse rt p i st = h I factory Iwarehouse rt p i hidden layers and neurons 3 layers each 100 neurons with ReLU activation 3 layers each 100 neurons with ReLU activation output scalar score at = h Q factory Qwarehouse rt+1 p i discount factor γ 0.2 0.2 optimiser Adam Adam optimiser’s α 0.001 0.001 optimiser’s β1 0.9 0.9 optimiser’s β2 0.999 0.999 optimiser’s ε 1e-07 1e-07 software tensorflow-keras tensorflow-keras"
+  },
+  {
+    "chunk_id": "C0147",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "Adam optimiser’s α 0.001 0.001 optimiser’s β1 0.9 0.9 optimiser’s β2 0.999 0.999 optimiser’s ε 1e-07 1e-07 software tensorflow-keras tensorflow-keras Moreover, it does not generalise across states and actions since it only uses tabular representation"
+  },
+  {
+    "chunk_id": "C0148",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "In this section, we explore another approach called policy gradient that could operate on continuous space and generalise. Training is done using Algorithm 2 (see Appendix). Both critic and actor agents are represented with neural networks whose hyperparameters are specified in Table 4. We chose default hyperparameters that are prescribed by the tensorflowkeras software package. During training, both critic and actor are trained iteratively. However during testing, only the actor is used. Multi-agent Temporal Difference Advantage Actor-Critic Although centralised methods work, they scale exponentially with the number of agents"
+  },
+  {
+    "chunk_id": "C0149",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "In this section we explore decentralised methods where each agent can only see its’ own Table 5: Multi-agent A2C Neural Network Hyperparameters Value Network Policy Network number of instances 1 3 input st = h I factory Iwarehouse rt p i si t = h Ii Qi+1 i for i ∈ { factory, warehouse} hidden layers and neurons 3 layers each 100 neurons with ReLU activation 3 layers each 100 neurons with ReLU activation output scalar score ai t = Qi for i ∈ { factory, warehouse} and aretailer t = rt+1 p discount factor γ 0.2 0.2 optimiser Adam Adam optimiser’s α 0.001 0.001 optimiser’s β1 0.9 0.9 optimiser’s β2 0.999 0.999 optimiser’s ε 1e-07 1e-07 software tensorflow-keras tensorflow-keras inventory and demand. As a result, the model would scale linearly with the number of agents"
+  },
+  {
+    "chunk_id": "C0150",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "As a result, the model would scale linearly with the number of agents. In particular we focus on a particular strand of decentralised reinforcement learning algorithm called multi-agent A2C. As mentioned in Algorithm 3 (see Appendix), this method requires a centralised critic that will only be present during training. Meanwhile, in testing, the actors are all decentralised. The critic sees joint state st = h I factory Iwarehouse rt p i , while the actor sees a local state i.e. s factory t = h I factory Qwarehouse i for factory, and swarehouse t = h Iwarehouse Qretailer i for warehouse respectively. Training is done using Algorithm 3. Both critic and actor are represented with neural networks whose hyperparameters are specified in Table 5"
+  },
+  {
+    "chunk_id": "C0151",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 7,
+    "text": "Training is done using Algorithm 3. Both critic and actor are represented with neural networks whose hyperparameters are specified in Table 5. We chose default hyperparameters that are prescribed by the tensorflow-keras software package. 6. Experimental Results Experiments were performed on a Dell laptop with Intel i9-9980HK CPU, 2.4 GHz processor and 16 GB RAM. Tabular Q-Learning Table 6 shows the resulting 95% CI average inventory level for both case 1 and case 2 when the agents are trained from scratch 10 times with different random initial conditions. As hypothesised, the result shows that the agent’s behaviour is suboptimal but close to the analytically-derived solutions, as defined in the two columns: Case 1 and Case 2 Analytical."
+  },
+  {
+    "chunk_id": "C0152",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "Table 6: Q-Learning Case 1 and 2 95% CI Average Inventory Level Case 1 RL Case 1 Analytical Case 2 RL Case 2 Analytical rp [1.02, 1.12] 6 [3.58, 3.86] 6 Iwarehouse [11.22, 13.34] 13 [1.29, 1.7] 0 Ifactory [0.41, 0.98] 0 [11.91, 13.18] 13 The results demonstrate that Q-Learning works well, however the main caveat is that this method assumes a discrete action space. In our problem case where each agent could choose between ordering 0 to 30 items (maximum capacity), this means that each agent has 30 possible actions. This scales exponentially with the number of agents (assuming n agents all with similar action space, the joint action space will be 30n). Moreover the agent does not generalise across states and actions as each entry is treated as another row in the table"
+  },
+  {
+    "chunk_id": "C0153",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "Moreover the agent does not generalise across states and actions as each entry is treated as another row in the table. Temporal Difference Advantage Actor-Critic From Table 7 we can observe the resulting 95% CI average inventory level for both case 1 and case 2 when the agents are trained 10 times from different random initial conditions. The agents learned to keep inventory levels that as hypothesised, are suboptimal but close to the solutions that were derived analytically"
+  },
+  {
+    "chunk_id": "C0154",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "The agents learned to keep inventory levels that as hypothesised, are suboptimal but close to the solutions that were derived analytically. Table 7: A2C Case 1 and 2 95% CI Average Inventory Level Case 1 RL Case 1 Analytical Case 2 RL Case 2 Analytical rp [2.11, 2.84] 6 [3.18, 3.77] 6 Iwarehouse [12.58, 15.11] 13 [0.37, 0.85] 0 Ifactory [1.66, 2.87] 0 [8.97, 11.24] 13 Besides inventory level, A2C framework also provides additional insights as we can visualise both the actor’s and the critic’s behavior i.e. input-output relationship. We analyse both critic/value and actor/policy network’s input-output mapping for both cases 1 (Figure 4(a)) and 2 (Figure 4(b)). Figure 4(a) indicates that state Ifactory = 0 and Iwarehouse > 13 are preferable for case 1, as predicted by our hypothesis"
+  },
+  {
+    "chunk_id": "C0155",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "Figure 4(a) indicates that state Ifactory = 0 and Iwarehouse > 13 are preferable for case 1, as predicted by our hypothesis. We’ve also plotted the policy network output for agent Factory. Q factory is always kept to a minimum unless Ifactory and Iwarehouse approach zero. This encourages Factory to fulfill demand from existing stocks, hence resulting in a lean behaviour. Meanwhile, Figure 4(b) shows that for case 2 state I factory > 13 and Iwarehouse = 0 are preferable, similar to our hypothesis. Also plotted is the policy network output for agent Factory. Q factory is always placed if I factory approaches zero. However, if Ifactory is too much, Q factory will be cut down to zero, encouraging Factory to fulfill demand from existing stocks"
+  },
+  {
+    "chunk_id": "C0156",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "However, if Ifactory is too much, Q factory will be cut down to zero, encouraging Factory to fulfill demand from existing stocks. This results in a consistent, innovative stock-keeping behavior. (a) A2C Case 1 Value-Policy Visualisation (b) A2C Case 2 Value-Policy Visualisation Figure 4: A2C Value-Policy Visualisation Multi-agent Temporal Difference Advantage Actor-Critic Similar to Q-Learning and A2C, we train the agents 10 times from different random initial conditions for both cases 1 and 2, resulting in 95% CI average inventory level as seen in Table 8"
+  },
+  {
+    "chunk_id": "C0157",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "Table 8: Multi-agent A2C Case 1 and 2 95% CI Average Inventory Level Case 1 RL Case 1 Analytical Case 2 RL Case 2 Analytical rp [2.73, 3.09] 6 [2.94, 3.46] 6 Iwarehouse [13.98, 19.46] 13 [1.97, 2.96] 0 I factory [0.58, 1.64] 0 [8.64, 10.98] 13 Multi-agent A2C, akin to the previous A2C algorithm, also provides additional insights as we can visualise both actor’s and critic’s behavior i.e. input-output relationship. These can be seen in Figure 5(a) Figure 5(b), for case 1 and 2 respectively. From Figure 5(a), we can see that the agents prefer state Ifactory = 0 and Iwarehouse > 13, as predicted by our hypothesis. Looking at the policy network output for agent Factory, we can obtain a better understanding of the agent’s behaviour"
+  },
+  {
+    "chunk_id": "C0158",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 8,
+    "text": "Looking at the policy network output for agent Factory, we can obtain a better understanding of the agent’s behaviour. In this case, Factory will only produce Q factory if I factory = 0 and it receives demand Qwarehouse from Warehouse. This results in lean behaviour. On the other hand for case 2, Figure 5(b) shows that state Ifactory > 13 and Iwarehouse = 0 are"
+  },
+  {
+    "chunk_id": "C0159",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 9,
+    "text": "(a) Multi-agent A2C Case 1 Value-Policy Visualisation (b) Multi-agent A2C Case 2 Value-Policy Visualisation Figure 5: Multi-agent A2C Value-Policy Visualisation preferable. We’ve also plotted the policy network output for agent Factory. Factory will always produce Q factory if Ifactory approaches zero, regardless of demand. However, if Ifactory is too much, Q factory will be cut down to a minimum, encouraging Factory to use existing stocks to fulfill demand. Once more this results in a consistent, innovative stock-keeping behavior. In the next section, we compare the performance of the three algorithms: tabular Q-Learning (single Q), centralised A2C (single PG) and decentralised A2C (multi PG) in terms of their convergence and execution time"
+  },
+  {
+    "chunk_id": "C0160",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 9,
+    "text": "Convergence Convergence analysis shows the speed at which agents learn to maximise rewards. In other words, how many training episodes are needed before agents learn the optimum behavior. In this experiment, the number of time steps per episode is kept at 1000. Figure 6(a) and 6(b) show that both centralised and decentralised A2C methods require less episodes than tabular Q-Learning to converge. After about 200 episodes, the former has converged while the latter needs about 3000 episodes to reach the same behavior. Execution Time Execution time refers to the amount of learning time that each algorithm requires for every episode. For tabular Q-learning this refers to the time it needs to update each table entry. Meanwhile for A2C this is the time taken to perform backpropagation"
+  },
+  {
+    "chunk_id": "C0161",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 9,
+    "text": "Meanwhile for A2C this is the time taken to perform backpropagation. Figure 7 shows that Tabular Q-Learning is faster than both centralised and decentralised A2C. This is expected since tabular Q-Learning performs a simple table lookup and update. Note that in this experiment we only use CPU for training. Due to the nature of backpropagation, the execution time (a) Convergence Comparison Case 1. (Left) Raw rewards over iterations until 200 and 3000 episodes. (Right) Moving Average of 10 rewards over iterations obtained from the left charts. (b) Convergence Comparison Case 2. (Left) Raw rewards over iterations until 200 and 3000 episodes. (Right) Moving Average of 10 rewards over iterations obtained from the left charts"
+  },
+  {
+    "chunk_id": "C0162",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 9,
+    "text": "(Left) Raw rewards over iterations until 200 and 3000 episodes. (Right) Moving Average of 10 rewards over iterations obtained from the left charts. Figure 6: Convergence Comparison of both A2C methods can be significantly improved if GPU parallelisation is used. Figure 7: Execution Time Comparison Based on the analysis done in this chapter, we can conclude that Multi-Agent A2C uses less information than both A2C and Tabular Q- Learning. In particular, the former only requires each agent to see their local inventory level and customer demand, whereas the latter need to see every other agents’ inventory level. In terms of convergence, both Multi-Agent A2C and A2C require less episodes to converge, since these algorithms generalise better than Tabular Q-Learning"
+  },
+  {
+    "chunk_id": "C0163",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 9,
+    "text": "Nonetheless, when it comes to actual execution time, Tabular Q-Learning still triumphs over the others. More fundamental research is needed to speed up the two A2C algorithms."
+  },
+  {
+    "chunk_id": "C0164",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "7. Discussion and Conclusions The safety stock optimisation problem has been studied for decades. Nevertheless, it is puzzling why many companies, in practice, tend to still use rather simplistic means to calculate safety stock level [3]. One reason is highlighted by Humair et al. [13], where most emphases have been put on deriving algorithms with provable optimality, often at the expense of simplifying reality. However, companies are typically not as concerned about using the most optimally proven yet oversimplified policy. Instead, they prefer to utilise solutions that accommodates their actual pain points"
+  },
+  {
+    "chunk_id": "C0165",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "Instead, they prefer to utilise solutions that accommodates their actual pain points. We postulate that Reinforcement Learning (RL) algorithms may have a role to play in safety stock optimisation as its strength lies in the types of challenges companies find in adopting optimisation approaches to safety stock problems they face. These include ability to handle complex environments dynamically and as such, being able to to optimise both safety stock level and order quantity rule simultaneously. Such facets of the safety stock problem have not been well-studied in literature. It is often unrealistically assumed that actors forming the various echelons of a supply chain all use the same simple order quantity rule. RL mitigates these assumptions by its nature"
+  },
+  {
+    "chunk_id": "C0166",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "RL mitigates these assumptions by its nature. To measure the efficacy of RL for safety stock optimisation, we designed a problem involving a serial structure with three agents. Three RL algorithms have been adopted to the problem including tabular Q- Learning, TD Advantage Actor Critic (A2C) and multi-agent TD A2C. The agents are trained to maximise their joint rewards i.e. minimising total inventory cost and stock-out levels. The trained RL algorithm results in two neural networks: actor and critic. The former governs the agents’ order quantity rule while the latter calculates the desired safety stock level, all conditioned upon the current inventory levels of all agents"
+  },
+  {
+    "chunk_id": "C0167",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "The algorithms were validated using a mathematical programming approach as the baseline, which assumed a priori that the order quantity rule follows a base stock policy e.g. equivalent to base stock - current inventory. However, we have also encountered several challenges with RL-based optimisation algorithms that are worthy for future investigation. First, while neural network based policies could capture more complex behaviour, they are often difficult to interpret. In the wider literature of machine learning, this is often referred to as the explainability problem"
+  },
+  {
+    "chunk_id": "C0168",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "In the wider literature of machine learning, this is often referred to as the explainability problem. Explainability is a concern for practitioners, as it reduces trust in the algorithm and its output, especially because optimality of an RL-based solution cannot be mathematically proven – it is typically assumed that convergence of reward is equivalent to reaching optimality. Second, the convergence rate and execution time of RL-based models are still slow relative to analytical-based mathematical programming approaches. It is currently still difficult to scale RL to a very large number of agents. However, researchers have actively been working on tackling this problem"
+  },
+  {
+    "chunk_id": "C0169",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "However, researchers have actively been working on tackling this problem. Our experiment shows that certain classes of RL, like the Multi-Agent A2C, could scale better than traditional Q- Learning. Nevertheless, more investigation is needed to improve its’ execution time. Therefore practically speaking, in the current state, there is a trade offbetween deploying an RL algorithm for a more realistic, out of the box solutions, and the time it takes to arrive at solutions. Given these challenges, there are several extensions to our current approach that could be further explored"
+  },
+  {
+    "chunk_id": "C0170",
+    "source": "rl_safety_stock_optimisation_2021.pdf",
+    "page": 10,
+    "text": "Given these challenges, there are several extensions to our current approach that could be further explored. These include: experimentation with more complex supply chain structures, incorporating general stochastic demand patterns reflecting Enterprise Resources Planning (ERP) system data, and incorporating more complex customer behaviour such as backordering. Furthermore, extension of the model to allow local-based information would be a natural progression. With the Actor-Critic framework, this would translate into using actor and critic that are both decentralised, such that each supply agent pursues their own goals with locally available information."
+  }
+]
