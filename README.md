@@ -129,7 +129,7 @@ Answer:
 Two interchangeable backends:
 
 1. **Groq LLM** — used automatically when `GROQ_API_KEY` is set (default `llama-3.3-70b-versatile`, temperature 0, fallback models `openai/gpt-oss-120b`, `llama-3.1-8b-instant`). Every `[filename, p. X]` citation in the LLM answer is validated against the retrieved chunks: citations that do not match a retrieved `(source, page)` are ignored/flagged, and an LLM refusal is normalised to the canonical abstention sentence with zero sources. If the Groq call fails (network, quota, invalid key), the pipeline silently falls back to the extractive backend.
-2. **Offline extractive fallback** (no `GROQ_API_KEY`, or `RAG_FORCE_EXTRACTIVE=1`) — fully deterministic and local. Retrieved chunks are split into sentence units; each unit is scored by a hybrid of embedding similarity to the rewritten query and IDF-weighted lexical overlap with the question. Up to 3 best units (at most one per retrieved chunk) are quoted verbatim with their `[filename, p. X]` citation. This is the mode in which the evaluation results below were produced (no API key was used).
+2. **Offline extractive fallback** (no `GROQ_API_KEY`, or `RAG_FORCE_EXTRACTIVE=1`) — fully deterministic and local. Retrieved chunks are split into sentence units; each unit is scored by a hybrid of embedding similarity to the rewritten query and IDF-weighted lexical overlap with the question. Up to 3 best units (at most one per retrieved chunk) are quoted verbatim with their `[filename, p. X]` citation. The evaluation results below were regenerated with the live Groq backend; the extractive fallback remains available and is separately verified.
 
 **Abstention** is enforced at three levels, for both backends:
 
@@ -191,7 +191,7 @@ Environment variables (see `.env.example`): `GROQ_API_KEY`, `GROQ_MODEL`, `RAG_T
 
 ## 5. Evaluation — T1–T5 test bank
 
-Run in `--extractive` mode (no API key); results saved in `results/eval_results.json` (generated 2026-12-20, Top-k = 4, 170 vectors / 384-d).
+Run with the configured Groq key by default; results saved in `results/eval_results.json` (live run generated 2026-12-20, Top-k = 4, 170 vectors / 384-d). The same test bank can be rerun with `--extractive` to verify the offline fallback.
 
 | Test | Question | Generated answer (verbatim) | Sources | Verdict |
 |---|---|---|---|---|
