@@ -56,6 +56,9 @@ rag-inventory-copilot/
 ├── results/
 │   └── eval_results.json      # last T1–T5 evaluation output (JSON)
 ├── screenshots/               # terminal & UI captures (pipeline, diagnostic mode, abstention)
+├── docs/
+│   ├── Fiche_reponse_Mini_projet_RAG_completee.docx   # filled course answer sheet (French, 14 pages)
+│   └── Fiche_reponse_Mini_projet_RAG_completee.pdf    # same answer sheet exported to PDF
 ├── requirements.txt
 ├── .env.example               # template (copy to .env and add GROQ_API_KEY)
 ├── .gitignore                 # ignores .env, __pycache__/, venv/, ...
